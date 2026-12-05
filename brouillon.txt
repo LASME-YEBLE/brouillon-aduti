@@ -23,3 +23,6 @@ bash: /home/termux/Bureau/Projet_academique/app/allo-planteur/vision/.venv/bin/p
 bash: /home/termux/Bureau/Projet_academique/app/allo-planteur/vision/.venv/bin/python3: No such file or directory
 (.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ ^C
 (.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ 
+
+
+zip -r allo-planteur.zip vision/scripts vision/dataset/processed vision/dataset/filtre vision/dataset/labels.json vision/dataset/labels_filtre.json
