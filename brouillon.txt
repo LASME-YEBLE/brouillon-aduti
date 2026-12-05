@@ -8,3 +8,18 @@ pip cache purge
 https://drive.google.com/file/d/14rUYOthWaevWzoJwRlt340pik0DtMlH8/view?usp=sharing
 
 https://drive.google.com/file/d/1w11LGNlI8OkVG-itm0D7PluVbtV8XGZB/view?usp=sharing
+
+
+.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur/vision$ python3 organiser.py --dry-run
+bash: /home/termux/Bureau/Projet_academique/app/allo-planteur/vision/.venv/bin/python3: No such file or directory
+(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur/vision$ cd ..
+(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ cd ..
+(.venv) termux@localhost:~/Bureau/Projet_academique/app$ cd ..
+(.venv) termux@localhost:~/Bureau/Projet_academique$ cd ..
+(.venv) termux@localhost:~/Bureau$ python3 organiser.py --dry-run
+bash: /home/termux/Bureau/Projet_academique/app/allo-planteur/vision/.venv/bin/python3: No such file or directory
+(.venv) termux@localhost:~/Bureau$ cd /home/termux/Bureau/Projet_academique/app/allo-planteur
+(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ python3 organiser.py --dry-run
+bash: /home/termux/Bureau/Projet_academique/app/allo-planteur/vision/.venv/bin/python3: No such file or directory
+(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ ^C
+(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ 
