@@ -26,3 +26,14 @@ bash: /home/termux/Bureau/Projet_academique/app/allo-planteur/vision/.venv/bin/p
 
 
 zip -r allo-planteur.zip vision/scripts vision/dataset/processed vision/dataset/filtre vision/dataset/labels.json vision/dataset/labels_filtre.json
+
+
+
+
+
+
+
+
+
+
+https://drive.google.com/file/d/1K2W_nogTXg87c8XLrYZ_FHv2r70eDUtJ/view?usp=sharing
