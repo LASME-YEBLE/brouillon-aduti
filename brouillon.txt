@@ -29,11 +29,9 @@ zip -r allo-planteur.zip vision/scripts vision/dataset/processed vision/dataset/
 
 
 
-
-
-
-
-
-
-
 https://drive.google.com/file/d/1K2W_nogTXg87c8XLrYZ_FHv2r70eDUtJ/view?usp=sharing
+
+
+
+Seuil du filtre (seuil_filtre, 0,70 par défaut) : décide si la photo est acceptée. S'il refuse trop de bonnes photos, descendez à 0,55 ou 0,60, pas moins.
+Seuil du diagnostic (seuil, 0,60 par défaut) : en dessous, le résultat est « incertain » et la fiche n'est pas donnée. Descendez à 0,50 au minimum.
