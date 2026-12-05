@@ -35,3 +35,17 @@ https://drive.google.com/file/d/1K2W_nogTXg87c8XLrYZ_FHv2r70eDUtJ/view?usp=shari
 
 Seuil du filtre (seuil_filtre, 0,70 par défaut) : décide si la photo est acceptée. S'il refuse trop de bonnes photos, descendez à 0,55 ou 0,60, pas moins.
 Seuil du diagnostic (seuil, 0,60 par défaut) : en dessous, le résultat est « incertain » et la fiche n'est pas donnée. Descendez à 0,50 au minimum.
+
+
+
+Contexte : chatbot agricole "Allô Planteur" (hackathon). Règle absolue : il répond UNIQUEMENT à partir des fiches validées de la base de connaissances. Sinon il répond exactement : "Je n'ai pas de fiche validée sur ce sujet, consultez un conseiller agricole."
+
+Problème : la recherche est lexicale. "effets d'un produit sur l'anacarde" ne trouve pas la fiche qui dit "anacardier", alors que le remplacement du mot marche. Aussi, le chatbot a répondu avec une fiche non validée ou avec ses propres connaissances.
+
+Mission, dans l'ordre. Lis d'abord le code de recherche et de génération, et dis-moi ce que tu trouves avant de modifier.
+1. Normalisation avant recherche : minuscules, sans accents, ponctuation retirée, racine simple (anacarde/anacardier/anacardiers). Fichier synonymes.json modifiable : anacarde, anacardier, cajou, noix de cajou ; cacao, cacaoyer, cacaoyère, cabosse ; manioc, manihot ; swollen shoot, CSSVD, gonflement des rameaux.
+2. Embeddings locaux, sans API payante : sentence-transformers, modèle intfloat/multilingual-e5-small. Préfixes "query: " pour la question et "passage: " pour les fiches. Découpe chaque fiche en paragraphes, calcule les vecteurs UNE fois, enregistre-les dans un fichier (cache), recalcule seulement si une fiche change.
+3. Recherche hybride : score = 0,6 x similarité cosinus + 0,4 x score mots-clés (BM25), les deux normalisés. Retourne le top-3 avec id de fiche et score.
+4. Garde-fous : n'indexe que les fiches au statut "validée". Si le meilleur score est sous un seuil (paramètre, valeur initiale 0,5), réponds avec le message de refus SANS appeler le LLM. Quand le LLM rédige, impose : réponds uniquement avec les extraits fournis, cite l'id de la fiche source, température 0. Toute réponse sans source est remplacée par le message de refus.
+5. Tests (pytest) : 20 questions reformulées (anacarde/anacardier/cajou, fautes, phrases longues) dont la bonne fiche doit sortir dans le top-3 ; 8 questions hors base ou sur fiche non validée qui doivent donner le refus. Affiche un tableau réussite/échec et ajuste le seuil.
+6. Garde le code simple et lisible, tourne hors ligne, ne dépasse pas 120 Mo de modèle. Ne copie aucun code externe sous licence incompatible. Dis-moi les fichiers modifiés et comment lancer les tests.
