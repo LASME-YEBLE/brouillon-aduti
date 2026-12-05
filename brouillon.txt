@@ -1,20 +1,36 @@
-Applique ton plan, avec ces réponses à tes quatre points et deux précisions.
+Mission : ajouter un assistant de traduction des fiches en dioula, avec validation humaine obligatoire. Lis d'abord le code existant (modèle de fiche, statuts, menu conseiller, recherche) et dis-moi ce que tu trouves avant de modifier.
 
-PÉRIMÈTRE
-- CHATBOT : strictement limité aux fiches validées.
-- DOCTEURS : agent distinct. Ils gardent leur LLM libre pour saluer, parler de météo, de parcelles, du ton, et ils utilisent notre modèle photo. NE remplace PAS leurs salutations ni leur météo par des textes fixes. Seule contrainte : tout conseil agronomique (traitement, dose, maladie, pratique) doit venir d'une fiche validée citée par son id, jamais de la connaissance propre du LLM.
+PRINCIPE (règle absolue)
+La traduction automatique produit seulement un BROUILLON. Aucun producteur ne voit une traduction non validée. Le chatbot reste limité aux fiches validées.
 
-TES QUATRE POINTS
-1. Refus : affiche « Je n'ai pas de fiche validée sur ce sujet, consultez un conseiller agricole » et garde la transmission automatique au conseiller en arrière-plan. Le LLM n'est jamais appelé avant ce refus.
-2. Salutations : textes fixes pour le chatbot seulement (voir périmètre pour les Docteurs).
-3. Embeddings : e5-small au format ONNX, version quantifiée int8, avec onnxruntime, sans torch, hors ligne. Gemini reste seulement en secours, hors du chemin principal. Préfixes "query: " et "passage: ". Cache des vecteurs, recalculé seulement si une fiche change.
-4. Seuil : fixe-le d'après le tableau des 28 questions de test, pas à l'avance.
+1. BASE DE DONNÉES
+- Table ou champ "traduction_fiche" : fiche_id, langue (ex. "dyu"), titre, contenu, statut ("a_relire" | "validee" | "rejetee"), modele ("nllb-200-distilled-600M"), cree_le, relu_par, relu_le, audio (chemin optionnel).
+- La fiche française validée n'est jamais modifiée par la traduction.
 
-ORDRE DE TRAVAIL
-A. Sécurité d'abord : (1) vérifier le statut « validée » dans fiche_precedente ; (2) température à 0 pour les réponses du chatbot ; (3) refuser toute réponse sans ligne SOURCES au lieu de lui attribuer la fiche principale ; (4) Docteurs : conseil agronomique uniquement via fiche citée.
-B. synonymes.json modifiable (anacarde, anacardier, cajou ; cacao, cacaoyer, cabosse ; manioc, manihot ; swollen shoot, CSSVD, gonflement des rameaux), chargé par recherche.py à la place des synonymes en dur.
-C. Embeddings locaux + recherche hybride. Le sens seul ne peut jamais déclencher une réponse : il faut au moins une preuve par les mots. Poids à régler sur les tests.
-D. Tests pytest : 20 questions reformulées (anacarde/anacardier/cajou, fautes, phrases longues) dont la bonne fiche sort dans le top-3, et 8 questions hors base ou sur fiche non validée qui doivent donner le refus. Tableau réussite/échec, puis réglage du seuil. Garde aussi scripts/evaluer_recherche.py (36/36).
+2. SERVICE DE TRADUCTION (hors ligne, sans API payante)
+- Modèle : facebook/nllb-200-distilled-600M via transformers (si torch est trop lourd, utilise la version CTranslate2 ou ONNX). Langue cible dioula : dyu_Latn, source : fra_Latn. VÉRIFIE que dyu_Latn existe dans le tokenizer ; sinon dis-le-moi et propose bam_Latn (bambara, proche) en le signalant clairement.
+- Découpe la fiche en phrases, traduis par lots, recolle. Garde les noms de maladies, doses et chiffres inchangés (protège-les avant traduction avec des marqueurs, remets-les après).
+- Charge le modèle une seule fois, mets la sortie en cache. Mesure le temps et la taille du modèle.
+
+3. INTERFACE CONSEILLER
+- Sur chaque fiche validée : bouton « Traduire en dioula ». Il crée une traduction au statut "a_relire".
+- Écran de relecture : texte français à gauche, brouillon dioula à droite, modifiable. Boutons « Valider » (statut "validee", enregistre relu_par et relu_le) et « Rejeter ». Bandeau visible : « Brouillon automatique, à relire par un locuteur ».
+- Champ optionnel pour téléverser un audio (mp3) lié à la traduction.
+
+4. CÔTÉ PRODUCTEUR
+- Choix de langue dans le profil (Français / Dioula).
+- Si langue = dioula et traduction "validee" existe : affiche-la avec le bouton « Écouter » si audio. Sinon réponds en français avec « Traduction en dioula bientôt disponible ». Ne montre JAMAIS un statut "a_relire".
+- Question du producteur écrite en dioula : traduis-la en français avec NLLB (dyu_Latn vers fra_Latn), lance la recherche normale, affiche la fiche trouvée avec sa source, et indique « Question traduite automatiquement ». Si le score est faible, refus habituel. Pas de reconnaissance vocale pour l'instant.
+
+5. TESTS
+- Un brouillon "a_relire" n'apparaît jamais côté producteur.
+- Les chiffres et noms de maladies sont conservés.
+- Le refus fonctionne sur une question dioula hors base.
+- Montre-moi 3 exemples réels de traduction pour que je les fasse relire.
+
+6. DOCUMENTATION ET LICENCE
+- Dans le README : NLLB-200 (Meta), licence CC-BY-NC (usage non commercial), rôle = aide à la traduction, validation humaine obligatoire.
+- Ajoute une ligne au journal IA.
 
 CONTRAINTES
-Code simple et lisible, aucune dépendance lourde, modèle sous ~120 Mo si possible, licences compatibles. Ne casse pas l'existant. À la fin : liste des fichiers modifiés, commande pour lancer les tests, et résultats chiffrés avant/après.
+Code simple, hors ligne, sans casser l'existant. Fin : liste des fichiers modifiés, commandes de test, temps de traduction, taille du modèle.
