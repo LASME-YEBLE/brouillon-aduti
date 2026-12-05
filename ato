@@ -1,0 +1,2070 @@
+.
+├── allo-planteur
+│   └── vision
+│       ├── dataset
+│       │   └── raw
+│       └── scripts
+├── cacao
+│   ├── brut
+│   │   ├── cabosse
+│   │   ├── cacao_swolset
+│   │   │   └── Leaves
+│   │   │       ├── Adults
+│   │   │       │   ├── Diseaded
+│   │   │       │   └── Healthy
+│   │   │       └── Young
+│   │   │           ├── Diseased
+│   │   │           └── Healthy
+│   │   ├── mangue
+│   │   │   └── MangoLeafBD Dataset
+│   │   │       ├── Anthracnose
+│   │   │       ├── Bacterial Canker
+│   │   │       ├── Cutting Weevil
+│   │   │       ├── Die Back
+│   │   │       ├── Gall Midge
+│   │   │       ├── Healthy
+│   │   │       ├── Powdery Mildew
+│   │   │       └── Sooty Mould
+│   │   ├── mes_photos_cacao
+│   │   ├── objets
+│   │   │   ├── 001.ak47
+│   │   │   ├── 002.american-flag
+│   │   │   ├── 003.backpack
+│   │   │   ├── 004.baseball-bat
+│   │   │   ├── 005.baseball-glove
+│   │   │   ├── 006.basketball-hoop
+│   │   │   ├── 007.bat
+│   │   │   ├── 008.bathtub
+│   │   │   ├── 009.bear
+│   │   │   ├── 010.beer-mug
+│   │   │   ├── 011.billiards
+│   │   │   ├── 012.binoculars
+│   │   │   ├── 013.birdbath
+│   │   │   ├── 014.blimp
+│   │   │   ├── 015.bonsai-101
+│   │   │   ├── 016.boom-box
+│   │   │   ├── 017.bowling-ball
+│   │   │   ├── 018.bowling-pin
+│   │   │   ├── 019.boxing-glove
+│   │   │   ├── 020.brain-101
+│   │   │   ├── 021.breadmaker
+│   │   │   ├── 022.buddha-101
+│   │   │   ├── 023.bulldozer
+│   │   │   ├── 024.butterfly
+│   │   │   ├── 025.cactus
+│   │   │   ├── 026.cake
+│   │   │   ├── 027.calculator
+│   │   │   ├── 028.camel
+│   │   │   ├── 029.cannon
+│   │   │   ├── 030.canoe
+│   │   │   ├── 031.car-tire
+│   │   │   ├── 032.cartman
+│   │   │   ├── 033.cd
+│   │   │   ├── 034.centipede
+│   │   │   ├── 035.cereal-box
+│   │   │   ├── 036.chandelier-101
+│   │   │   ├── 037.chess-board
+│   │   │   ├── 038.chimp
+│   │   │   ├── 039.chopsticks
+│   │   │   ├── 040.cockroach
+│   │   │   ├── 041.coffee-mug
+│   │   │   ├── 042.coffin
+│   │   │   ├── 043.coin
+│   │   │   ├── 044.comet
+│   │   │   ├── 045.computer-keyboard
+│   │   │   ├── 046.computer-monitor
+│   │   │   ├── 047.computer-mouse
+│   │   │   ├── 048.conch
+│   │   │   ├── 049.cormorant
+│   │   │   ├── 050.covered-wagon
+│   │   │   ├── 051.cowboy-hat
+│   │   │   ├── 052.crab-101
+│   │   │   ├── 053.desk-globe
+│   │   │   ├── 054.diamond-ring
+│   │   │   ├── 055.dice
+│   │   │   ├── 056.dog
+│   │   │   │   └── greg
+│   │   │   │       └── vision309
+│   │   │   ├── 057.dolphin-101
+│   │   │   ├── 058.doorknob
+│   │   │   ├── 059.drinking-straw
+│   │   │   ├── 060.duck
+│   │   │   ├── 061.dumb-bell
+│   │   │   ├── 062.eiffel-tower
+│   │   │   ├── 063.electric-guitar-101
+│   │   │   ├── 064.elephant-101
+│   │   │   ├── 065.elk
+│   │   │   ├── 066.ewer-101
+│   │   │   ├── 067.eyeglasses
+│   │   │   ├── 068.fern
+│   │   │   ├── 069.fighter-jet
+│   │   │   ├── 070.fire-extinguisher
+│   │   │   ├── 071.fire-hydrant
+│   │   │   ├── 072.fire-truck
+│   │   │   ├── 073.fireworks
+│   │   │   ├── 074.flashlight
+│   │   │   ├── 075.floppy-disk
+│   │   │   ├── 076.football-helmet
+│   │   │   ├── 077.french-horn
+│   │   │   ├── 078.fried-egg
+│   │   │   ├── 079.frisbee
+│   │   │   ├── 080.frog
+│   │   │   ├── 081.frying-pan
+│   │   │   ├── 082.galaxy
+│   │   │   ├── 083.gas-pump
+│   │   │   ├── 084.giraffe
+│   │   │   ├── 085.goat
+│   │   │   ├── 086.golden-gate-bridge
+│   │   │   ├── 087.goldfish
+│   │   │   ├── 088.golf-ball
+│   │   │   ├── 089.goose
+│   │   │   ├── 090.gorilla
+│   │   │   ├── 091.grand-piano-101
+│   │   │   ├── 092.grapes
+│   │   │   ├── 093.grasshopper
+│   │   │   ├── 094.guitar-pick
+│   │   │   ├── 095.hamburger
+│   │   │   ├── 096.hammock
+│   │   │   ├── 097.harmonica
+│   │   │   ├── 098.harp
+│   │   │   ├── 099.harpsichord
+│   │   │   ├── 100.hawksbill-101
+│   │   │   ├── 101.head-phones
+│   │   │   ├── 102.helicopter-101
+│   │   │   ├── 103.hibiscus
+│   │   │   ├── 104.homer-simpson
+│   │   │   ├── 105.horse
+│   │   │   ├── 106.horseshoe-crab
+│   │   │   ├── 107.hot-air-balloon
+│   │   │   ├── 108.hot-dog
+│   │   │   ├── 109.hot-tub
+│   │   │   ├── 110.hourglass
+│   │   │   ├── 111.house-fly
+│   │   │   ├── 112.human-skeleton
+│   │   │   ├── 113.hummingbird
+│   │   │   ├── 114.ibis-101
+│   │   │   ├── 115.ice-cream-cone
+│   │   │   ├── 116.iguana
+│   │   │   ├── 117.ipod
+│   │   │   ├── 118.iris
+│   │   │   ├── 119.jesus-christ
+│   │   │   ├── 120.joy-stick
+│   │   │   ├── 121.kangaroo-101
+│   │   │   ├── 122.kayak
+│   │   │   ├── 123.ketch-101
+│   │   │   ├── 124.killer-whale
+│   │   │   ├── 125.knife
+│   │   │   ├── 126.ladder
+│   │   │   ├── 127.laptop-101
+│   │   │   ├── 128.lathe
+│   │   │   ├── 129.leopards-101
+│   │   │   ├── 130.license-plate
+│   │   │   ├── 131.lightbulb
+│   │   │   ├── 132.light-house
+│   │   │   ├── 133.lightning
+│   │   │   ├── 134.llama-101
+│   │   │   ├── 135.mailbox
+│   │   │   ├── 136.mandolin
+│   │   │   ├── 137.mars
+│   │   │   ├── 138.mattress
+│   │   │   ├── 139.megaphone
+│   │   │   ├── 140.menorah-101
+│   │   │   ├── 141.microscope
+│   │   │   ├── 142.microwave
+│   │   │   ├── 143.minaret
+│   │   │   ├── 144.minotaur
+│   │   │   ├── 145.motorbikes-101
+│   │   │   ├── 146.mountain-bike
+│   │   │   ├── 147.mushroom
+│   │   │   ├── 148.mussels
+│   │   │   ├── 149.necktie
+│   │   │   ├── 150.octopus
+│   │   │   ├── 151.ostrich
+│   │   │   ├── 152.owl
+│   │   │   ├── 153.palm-pilot
+│   │   │   ├── 154.palm-tree
+│   │   │   ├── 155.paperclip
+│   │   │   ├── 156.paper-shredder
+│   │   │   ├── 157.pci-card
+│   │   │   ├── 158.penguin
+│   │   │   ├── 159.people
+│   │   │   ├── 160.pez-dispenser
+│   │   │   ├── 161.photocopier
+│   │   │   ├── 162.picnic-table
+│   │   │   ├── 163.playing-card
+│   │   │   ├── 164.porcupine
+│   │   │   ├── 165.pram
+│   │   │   ├── 166.praying-mantis
+│   │   │   ├── 167.pyramid
+│   │   │   ├── 168.raccoon
+│   │   │   ├── 169.radio-telescope
+│   │   │   ├── 170.rainbow
+│   │   │   ├── 171.refrigerator
+│   │   │   ├── 172.revolver-101
+│   │   │   ├── 173.rifle
+│   │   │   ├── 174.rotary-phone
+│   │   │   ├── 175.roulette-wheel
+│   │   │   ├── 176.saddle
+│   │   │   ├── 177.saturn
+│   │   │   ├── 178.school-bus
+│   │   │   ├── 179.scorpion-101
+│   │   │   ├── 180.screwdriver
+│   │   │   ├── 181.segway
+│   │   │   ├── 182.self-propelled-lawn-mower
+│   │   │   ├── 183.sextant
+│   │   │   ├── 184.sheet-music
+│   │   │   ├── 185.skateboard
+│   │   │   ├── 186.skunk
+│   │   │   ├── 187.skyscraper
+│   │   │   ├── 188.smokestack
+│   │   │   ├── 189.snail
+│   │   │   ├── 190.snake
+│   │   │   ├── 191.sneaker
+│   │   │   ├── 192.snowmobile
+│   │   │   ├── 193.soccer-ball
+│   │   │   ├── 194.socks
+│   │   │   ├── 195.soda-can
+│   │   │   ├── 196.spaghetti
+│   │   │   ├── 197.speed-boat
+│   │   │   ├── 198.spider
+│   │   │   ├── 199.spoon
+│   │   │   ├── 200.stained-glass
+│   │   │   ├── 201.starfish-101
+│   │   │   ├── 202.steering-wheel
+│   │   │   ├── 203.stirrups
+│   │   │   ├── 204.sunflower-101
+│   │   │   ├── 205.superman
+│   │   │   ├── 206.sushi
+│   │   │   ├── 207.swan
+│   │   │   ├── 208.swiss-army-knife
+│   │   │   ├── 209.sword
+│   │   │   ├── 210.syringe
+│   │   │   ├── 211.tambourine
+│   │   │   ├── 212.teapot
+│   │   │   ├── 213.teddy-bear
+│   │   │   ├── 214.teepee
+│   │   │   ├── 215.telephone-box
+│   │   │   ├── 216.tennis-ball
+│   │   │   ├── 217.tennis-court
+│   │   │   ├── 218.tennis-racket
+│   │   │   ├── 219.theodolite
+│   │   │   ├── 220.toaster
+│   │   │   ├── 221.tomato
+│   │   │   ├── 222.tombstone
+│   │   │   ├── 223.top-hat
+│   │   │   ├── 224.touring-bike
+│   │   │   ├── 225.tower-pisa
+│   │   │   ├── 226.traffic-light
+│   │   │   ├── 227.treadmill
+│   │   │   ├── 228.triceratops
+│   │   │   ├── 229.tricycle
+│   │   │   ├── 230.trilobite-101
+│   │   │   ├── 231.tripod
+│   │   │   ├── 232.t-shirt
+│   │   │   ├── 233.tuning-fork
+│   │   │   ├── 234.tweezer
+│   │   │   ├── 235.umbrella-101
+│   │   │   ├── 236.unicorn
+│   │   │   ├── 237.vcr
+│   │   │   ├── 238.video-projector
+│   │   │   ├── 239.washing-machine
+│   │   │   ├── 240.watch-101
+│   │   │   ├── 241.waterfall
+│   │   │   ├── 242.watermelon
+│   │   │   ├── 243.welding-mask
+│   │   │   ├── 244.wheelbarrow
+│   │   │   ├── 245.windmill
+│   │   │   ├── 246.wine-bottle
+│   │   │   ├── 247.xylophone
+│   │   │   ├── 248.yarmulke
+│   │   │   ├── 249.yo-yo
+│   │   │   ├── 250.zebra
+│   │   │   ├── 251.airplanes-101
+│   │   │   ├── 252.car-side-101
+│   │   │   ├── 253.faces-easy-101
+│   │   │   ├── 254.greyhound
+│   │   │   ├── 255.tennis-shoes
+│   │   │   ├── 256.toad
+│   │   │   └── 257.clutter
+│   │   ├── plantdoc
+│   │   │   ├── test
+│   │   │   │   ├── Apple leaf
+│   │   │   │   ├── Apple rust leaf
+│   │   │   │   ├── Apple Scab Leaf
+│   │   │   │   ├── Bell_pepper leaf
+│   │   │   │   ├── Bell_pepper leaf spot
+│   │   │   │   ├── Blueberry leaf
+│   │   │   │   ├── Cherry leaf
+│   │   │   │   ├── Corn Gray leaf spot
+│   │   │   │   ├── Corn leaf blight
+│   │   │   │   ├── Corn rust leaf
+│   │   │   │   ├── grape leaf
+│   │   │   │   ├── grape leaf black rot
+│   │   │   │   ├── Peach leaf
+│   │   │   │   ├── Potato leaf early blight
+│   │   │   │   ├── Potato leaf late blight
+│   │   │   │   ├── Raspberry leaf
+│   │   │   │   ├── Soyabean leaf
+│   │   │   │   ├── Squash Powdery mildew leaf
+│   │   │   │   ├── Strawberry leaf
+│   │   │   │   ├── Tomato Early blight leaf
+│   │   │   │   ├── Tomato leaf
+│   │   │   │   ├── Tomato leaf bacterial spot
+│   │   │   │   ├── Tomato leaf late blight
+│   │   │   │   ├── Tomato leaf mosaic virus
+│   │   │   │   ├── Tomato leaf yellow virus
+│   │   │   │   ├── Tomato mold leaf
+│   │   │   │   └── Tomato Septoria leaf spot
+│   │   │   └── train
+│   │   │       ├── Apple leaf
+│   │   │       ├── Apple rust leaf
+│   │   │       ├── Apple Scab Leaf
+│   │   │       ├── Bell_pepper leaf
+│   │   │       ├── Bell_pepper leaf spot
+│   │   │       ├── Blueberry leaf
+│   │   │       ├── Cherry leaf
+│   │   │       ├── Corn Gray leaf spot
+│   │   │       ├── Corn leaf blight
+│   │   │       ├── Corn rust leaf
+│   │   │       ├── grape leaf
+│   │   │       ├── grape leaf black rot
+│   │   │       ├── Peach leaf
+│   │   │       ├── Potato leaf early blight
+│   │   │       ├── Potato leaf late blight
+│   │   │       ├── Raspberry leaf
+│   │   │       ├── Soyabean leaf
+│   │   │       ├── Squash Powdery mildew leaf
+│   │   │       ├── Strawberry leaf
+│   │   │       ├── Tomato Early blight leaf
+│   │   │       ├── Tomato leaf
+│   │   │       ├── Tomato leaf bacterial spot
+│   │   │       ├── Tomato leaf late blight
+│   │   │       ├── Tomato leaf mosaic virus
+│   │   │       ├── Tomato leaf yellow virus
+│   │   │       ├── Tomato mold leaf
+│   │   │       ├── Tomato Septoria leaf spot
+│   │   │       └── Tomato two spotted spider mites leaf
+│   │   └── plantvillage
+│   │       ├── data_distribution_for_SVM
+│   │       │   ├── test
+│   │       │   │   ├── 0
+│   │       │   │   ├── 1
+│   │       │   │   ├── 10
+│   │       │   │   ├── 11
+│   │       │   │   ├── 12
+│   │       │   │   ├── 13
+│   │       │   │   ├── 14
+│   │       │   │   ├── 15
+│   │       │   │   ├── 16
+│   │       │   │   ├── 17
+│   │       │   │   ├── 18
+│   │       │   │   ├── 19
+│   │       │   │   ├── 2
+│   │       │   │   ├── 20
+│   │       │   │   ├── 21
+│   │       │   │   ├── 22
+│   │       │   │   ├── 23
+│   │       │   │   ├── 24
+│   │       │   │   ├── 25
+│   │       │   │   ├── 26
+│   │       │   │   ├── 27
+│   │       │   │   ├── 28
+│   │       │   │   ├── 29
+│   │       │   │   ├── 3
+│   │       │   │   ├── 30
+│   │       │   │   ├── 31
+│   │       │   │   ├── 32
+│   │       │   │   ├── 33
+│   │       │   │   ├── 34
+│   │       │   │   ├── 35
+│   │       │   │   ├── 36
+│   │       │   │   ├── 37
+│   │       │   │   ├── 4
+│   │       │   │   ├── 5
+│   │       │   │   ├── 6
+│   │       │   │   ├── 7
+│   │       │   │   ├── 8
+│   │       │   │   └── 9
+│   │       │   └── train
+│   │       │       ├── 0
+│   │       │       ├── 1
+│   │       │       ├── 10
+│   │       │       ├── 11
+│   │       │       ├── 12
+│   │       │       ├── 13
+│   │       │       ├── 14
+│   │       │       ├── 15
+│   │       │       ├── 16
+│   │       │       ├── 17
+│   │       │       ├── 18
+│   │       │       ├── 19
+│   │       │       ├── 2
+│   │       │       ├── 20
+│   │       │       ├── 21
+│   │       │       ├── 22
+│   │       │       ├── 23
+│   │       │       ├── 24
+│   │       │       ├── 25
+│   │       │       ├── 26
+│   │       │       ├── 27
+│   │       │       ├── 28
+│   │       │       ├── 29
+│   │       │       ├── 3
+│   │       │       ├── 30
+│   │       │       ├── 31
+│   │       │       ├── 32
+│   │       │       ├── 33
+│   │       │       ├── 34
+│   │       │       ├── 35
+│   │       │       ├── 36
+│   │       │       ├── 37
+│   │       │       ├── 4
+│   │       │       ├── 5
+│   │       │       ├── 6
+│   │       │       ├── 7
+│   │       │       ├── 8
+│   │       │       └── 9
+│   │       ├── generated_for_paper
+│   │       ├── leaf_grouping
+│   │       │   ├── filtered_leafmaps
+│   │       │   └── leaf_maps
+│   │       ├── logs
+│   │       ├── raw
+│   │       │   ├── color
+│   │       │   │   ├── Apple___Apple_scab
+│   │       │   │   ├── Apple___Black_rot
+│   │       │   │   ├── Apple___Cedar_apple_rust
+│   │       │   │   ├── Apple___healthy
+│   │       │   │   ├── Blueberry___healthy
+│   │       │   │   ├── Cherry_(including_sour)___healthy
+│   │       │   │   ├── Cherry_(including_sour)___Powdery_mildew
+│   │       │   │   ├── Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+│   │       │   │   ├── Corn_(maize)___Common_rust_
+│   │       │   │   ├── Corn_(maize)___healthy
+│   │       │   │   ├── Corn_(maize)___Northern_Leaf_Blight
+│   │       │   │   ├── Grape___Black_rot
+│   │       │   │   ├── Grape___Esca_(Black_Measles)
+│   │       │   │   ├── Grape___healthy
+│   │       │   │   ├── Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+│   │       │   │   ├── Orange___Haunglongbing_(Citrus_greening)
+│   │       │   │   ├── Peach___Bacterial_spot
+│   │       │   │   ├── Peach___healthy
+│   │       │   │   ├── Pepper,_bell___Bacterial_spot
+│   │       │   │   ├── Pepper,_bell___healthy
+│   │       │   │   ├── Potato___Early_blight
+│   │       │   │   ├── Potato___healthy
+│   │       │   │   ├── Potato___Late_blight
+│   │       │   │   ├── Raspberry___healthy
+│   │       │   │   ├── Soybean___healthy
+│   │       │   │   ├── Squash___Powdery_mildew
+│   │       │   │   ├── Strawberry___healthy
+│   │       │   │   ├── Strawberry___Leaf_scorch
+│   │       │   │   ├── Tomato___Bacterial_spot
+│   │       │   │   ├── Tomato___Early_blight
+│   │       │   │   ├── Tomato___healthy
+│   │       │   │   ├── Tomato___Late_blight
+│   │       │   │   ├── Tomato___Leaf_Mold
+│   │       │   │   ├── Tomato___Septoria_leaf_spot
+│   │       │   │   ├── Tomato___Spider_mites Two-spotted_spider_mite
+│   │       │   │   ├── Tomato___Target_Spot
+│   │       │   │   ├── Tomato___Tomato_mosaic_virus
+│   │       │   │   └── Tomato___Tomato_Yellow_Leaf_Curl_Virus
+│   │       │   ├── grayscale
+│   │       │   │   ├── Apple___Apple_scab
+│   │       │   │   ├── Apple___Black_rot
+│   │       │   │   ├── Apple___Cedar_apple_rust
+│   │       │   │   ├── Apple___healthy
+│   │       │   │   ├── Blueberry___healthy
+│   │       │   │   ├── Cherry_(including_sour)___healthy
+│   │       │   │   ├── Cherry_(including_sour)___Powdery_mildew
+│   │       │   │   ├── Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+│   │       │   │   ├── Corn_(maize)___Common_rust_
+│   │       │   │   ├── Corn_(maize)___healthy
+│   │       │   │   ├── Corn_(maize)___Northern_Leaf_Blight
+│   │       │   │   ├── Grape___Black_rot
+│   │       │   │   ├── Grape___Esca_(Black_Measles)
+│   │       │   │   ├── Grape___healthy
+│   │       │   │   ├── Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+│   │       │   │   ├── Orange___Haunglongbing_(Citrus_greening)
+│   │       │   │   ├── Peach___Bacterial_spot
+│   │       │   │   ├── Peach___healthy
+│   │       │   │   ├── Pepper,_bell___Bacterial_spot
+│   │       │   │   ├── Pepper,_bell___healthy
+│   │       │   │   ├── Potato___Early_blight
+│   │       │   │   ├── Potato___healthy
+│   │       │   │   ├── Potato___Late_blight
+│   │       │   │   ├── Raspberry___healthy
+│   │       │   │   ├── Soybean___healthy
+│   │       │   │   ├── Squash___Powdery_mildew
+│   │       │   │   ├── Strawberry___healthy
+│   │       │   │   ├── Strawberry___Leaf_scorch
+│   │       │   │   ├── Tomato___Bacterial_spot
+│   │       │   │   ├── Tomato___Early_blight
+│   │       │   │   ├── Tomato___healthy
+│   │       │   │   ├── Tomato___Late_blight
+│   │       │   │   ├── Tomato___Leaf_Mold
+│   │       │   │   ├── Tomato___Septoria_leaf_spot
+│   │       │   │   ├── Tomato___Spider_mites Two-spotted_spider_mite
+│   │       │   │   ├── Tomato___Target_Spot
+│   │       │   │   ├── Tomato___Tomato_mosaic_virus
+│   │       │   │   └── Tomato___Tomato_Yellow_Leaf_Curl_Virus
+│   │       │   └── segmented
+│   │       │       ├── Apple___Apple_scab
+│   │       │       ├── Apple___Black_rot
+│   │       │       ├── Apple___Cedar_apple_rust
+│   │       │       ├── Apple___healthy
+│   │       │       ├── Blueberry___healthy
+│   │       │       ├── Cherry_(including_sour)___healthy
+│   │       │       ├── Cherry_(including_sour)___Powdery_mildew
+│   │       │       ├── Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+│   │       │       ├── Corn_(maize)___Common_rust_
+│   │       │       ├── Corn_(maize)___healthy
+│   │       │       ├── Corn_(maize)___Northern_Leaf_Blight
+│   │       │       ├── Grape___Black_rot
+│   │       │       ├── Grape___Esca_(Black_Measles)
+│   │       │       ├── Grape___healthy
+│   │       │       ├── Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+│   │       │       ├── Orange___Haunglongbing_(Citrus_greening)
+│   │       │       ├── Peach___Bacterial_spot
+│   │       │       ├── Peach___healthy
+│   │       │       ├── Pepper,_bell___Bacterial_spot
+│   │       │       ├── Pepper,_bell___healthy
+│   │       │       ├── Potato___Early_blight
+│   │       │       ├── Potato___healthy
+│   │       │       ├── Potato___Late_blight
+│   │       │       ├── Raspberry___healthy
+│   │       │       ├── Soybean___healthy
+│   │       │       ├── Squash___Powdery_mildew
+│   │       │       ├── Strawberry___healthy
+│   │       │       ├── Strawberry___Leaf_scorch
+│   │       │       ├── Tomato___Bacterial_spot
+│   │       │       ├── Tomato___Early_blight
+│   │       │       ├── Tomato___healthy
+│   │       │       ├── Tomato___Late_blight
+│   │       │       ├── Tomato___Leaf_Mold
+│   │       │       ├── Tomato___Septoria_leaf_spot
+│   │       │       ├── Tomato___Spider_mites Two-spotted_spider_mite
+│   │       │       ├── Tomato___Target_Spot
+│   │       │       ├── Tomato___Tomato_mosaic_virus
+│   │       │       └── Tomato___Tomato_Yellow_Leaf_Curl_Virus
+│   │       ├── scripts
+│   │       └── utils
+│   └── data
+│       ├── test
+│       │   ├── autre
+│       │   └── cacao
+│       ├── train
+│       │   ├── autre
+│       │   └── cacao
+│       └── val
+│           ├── autre
+│           └── cacao
+├── dataset_final_test
+│   └── dataset_final
+│       └── test
+│           ├── cabosse_pourriture_brune
+│           ├── cabosse_saine
+│           ├── feuille_anthracnose
+│           ├── feuille_saine
+│           └── feuille_swollen_shoot
+├── Dataset for Crop Pest and Disease Detection
+│   ├── CCMT Dataset-Augmented
+│   │   ├── Cashew
+│   │   │   ├── test_set
+│   │   │   │   ├── anthracnose
+│   │   │   │   ├── gumosis
+│   │   │   │   ├── healthy
+│   │   │   │   ├── leaf miner
+│   │   │   │   └── red rust
+│   │   │   └── train_set
+│   │   │       ├── anthracnose3102
+│   │   │       ├── gumosis1714
+│   │   │       ├── healthy5877
+│   │   │       ├── leaf miner3466
+│   │   │       └── red rust4751
+│   │   ├── Cassava
+│   │   │   ├── test_set
+│   │   │   │   ├── bacterial blight
+│   │   │   │   ├── brown spot
+│   │   │   │   ├── green mite
+│   │   │   │   ├── healthy
+│   │   │   │   └── mosaic
+│   │   │   └── train_set
+│   │   │       ├── bacterial blight
+│   │   │       ├── bacterial blight3241
+│   │   │       ├── brown spot
+│   │   │       ├── green mite
+│   │   │       ├── healthy
+│   │   │       └── mosaic
+│   │   ├── Maize
+│   │   │   ├── test_set
+│   │   │   │   ├── fall armyworm
+│   │   │   │   ├── grasshoper
+│   │   │   │   ├── healthy
+│   │   │   │   ├── leaf beetle
+│   │   │   │   ├── leaf blight
+│   │   │   │   ├── leaf spot
+│   │   │   │   └── streak virus
+│   │   │   └── train_set
+│   │   │       ├── fall armyworm
+│   │   │       ├── grasshoper
+│   │   │       ├── healthy
+│   │   │       ├── leaf beetle
+│   │   │       ├── leaf blight
+│   │   │       ├── leaf spot
+│   │   │       └── streak virus
+│   │   └── Tomato
+│   │       ├── test_set
+│   │       │   ├── healthy
+│   │       │   ├── leaf blight
+│   │       │   ├── leaf curl
+│   │       │   ├── septoria leaf spot
+│   │       │   └── verticulium wilt
+│   │       └── train_set
+│   │           ├── healthy
+│   │           ├── leaf blight
+│   │           ├── leaf curl
+│   │           ├── septoria leaf spot
+│   │           └── verticulium wilt
+│   └── Raw Data
+│       └── CCMT Dataset
+│           ├── Cashew
+│           │   ├── anthracnose
+│           │   ├── gumosis
+│           │   ├── healthy
+│           │   ├── leaf miner
+│           │   └── red rust
+│           ├── Cassava
+│           │   ├── bacterial blight
+│           │   ├── brown spot
+│           │   ├── green mite
+│           │   ├── healthy
+│           │   └── mosaic
+│           ├── Maize
+│           │   ├── fall armyworm
+│           │   ├── grasshoper
+│           │   ├── healthy
+│           │   ├── leaf beetle
+│           │   ├── leaf blight
+│           │   ├── leaf spot
+│           │   └── streak virus
+│           └── Tomato
+│               ├── healthy
+│               ├── leaf blight
+│               ├── leaf curl
+│               ├── septoria leaf spot
+│               └── verticulium wilt
+├── entrainement
+│   └── normalise
+│       ├── anthracnose-leaf
+│       ├── cocoa-swollen-shoot-virus-leaf
+│       └── healthy-cocoa-leaf
+├── kokowa-backend
+│   ├── apps
+│   │   ├── accounts
+│   │   │   ├── migrations
+│   │   │   │   └── __pycache__
+│   │   │   ├── __pycache__
+│   │   │   └── services
+│   │   │       └── __pycache__
+│   │   ├── conversations
+│   │   │   ├── migrations
+│   │   │   │   └── __pycache__
+│   │   │   └── __pycache__
+│   │   ├── core
+│   │   │   ├── management
+│   │   │   │   ├── commands
+│   │   │   │   │   └── __pycache__
+│   │   │   │   └── __pycache__
+│   │   │   ├── migrations
+│   │   │   │   └── __pycache__
+│   │   │   ├── __pycache__
+│   │   │   ├── services
+│   │   │   │   └── __pycache__
+│   │   │   └── templates
+│   │   │       └── admin
+│   │   ├── kokowaai
+│   │   │   ├── migrations
+│   │   │   │   └── __pycache__
+│   │   │   ├── providers
+│   │   │   │   └── __pycache__
+│   │   │   └── __pycache__
+│   │   ├── kokowaconnect
+│   │   │   ├── migrations
+│   │   │   │   └── __pycache__
+│   │   │   └── __pycache__
+│   │   ├── kokowadoc
+│   │   │   ├── migrations
+│   │   │   │   └── __pycache__
+│   │   │   └── __pycache__
+│   │   ├── kokowaweather
+│   │   │   └── __pycache__
+│   │   ├── producers
+│   │   │   ├── migrations
+│   │   │   │   └── __pycache__
+│   │   │   └── __pycache__
+│   │   └── __pycache__
+│   ├── config
+│   │   └── __pycache__
+│   ├── media
+│   │   └── image
+│   ├── modeles_ia
+│   │   ├── kokowadoc
+│   │   │   ├── kokowadoc_model
+│   │   │   │   └── maladies
+│   │   │   └── __pycache__
+│   │   └── weather
+│   └── tests
+│       └── __pycache__
+├── KokowaDoc
+│   ├── ancien_pytorch
+│   ├── data_min
+│   │   ├── test -> /home/termux/Bureau/Projet_academique/app/KokowaDoc/dataset_final/test
+│   │   ├── train -> /home/termux/Bureau/Projet_academique/app/KokowaDoc/dataset_final/test
+│   │   └── val -> /home/termux/Bureau/Projet_academique/app/KokowaDoc/dataset_final/test
+│   ├── dataset_final
+│   │   └── test
+│   │       ├── cabosse_pourriture_brune
+│   │       ├── cabosse_saine
+│   │       ├── feuille_anthracnose
+│   │       ├── feuille_saine
+│   │       └── feuille_swollen_shoot
+│   ├── dataset_fusionne
+│   │   ├── cabosse_pourriture_brune
+│   │   ├── cabosse_saine
+│   │   ├── feuille_anthracnose
+│   │   ├── feuille_saine
+│   │   └── feuille_swollen_shoot
+│   ├── kokowadoc_model_v3
+│   └── __pycache__
+├── kokowa-web
+│   ├── node_modules
+│   │   ├── @alloc
+│   │   │   └── quick-lru
+│   │   ├── anymatch
+│   │   ├── any-promise
+│   │   │   └── register
+│   │   ├── arg
+│   │   ├── autoprefixer
+│   │   │   ├── bin
+│   │   │   ├── data
+│   │   │   └── lib
+│   │   │       └── hacks
+│   │   ├── baseline-browser-mapping
+│   │   │   └── dist
+│   │   ├── binary-extensions
+│   │   ├── braces
+│   │   │   └── lib
+│   │   ├── browserslist
+│   │   ├── camelcase-css
+│   │   ├── caniuse-lite
+│   │   │   ├── data
+│   │   │   │   ├── features
+│   │   │   │   └── regions
+│   │   │   └── dist
+│   │   │       ├── lib
+│   │   │       └── unpacker
+│   │   ├── chokidar
+│   │   │   ├── lib
+│   │   │   ├── node_modules
+│   │   │   │   └── glob-parent
+│   │   │   └── types
+│   │   ├── client-only
+│   │   ├── commander
+│   │   │   └── typings
+│   │   ├── csstype
+│   │   ├── detect-libc
+│   │   │   └── lib
+│   │   ├── didyoumean
+│   │   ├── dlv
+│   │   │   └── dist
+│   │   ├── electron-to-chromium
+│   │   ├── @emnapi
+│   │   │   └── runtime
+│   │   │       └── dist
+│   │   ├── escalade
+│   │   │   ├── dist
+│   │   │   └── sync
+│   │   ├── es-errors
+│   │   │   └── test
+│   │   ├── fast-glob
+│   │   │   ├── node_modules
+│   │   │   │   └── glob-parent
+│   │   │   └── out
+│   │   │       ├── managers
+│   │   │       ├── providers
+│   │   │       │   ├── filters
+│   │   │       │   ├── matchers
+│   │   │       │   └── transformers
+│   │   │       ├── readers
+│   │   │       ├── types
+│   │   │       └── utils
+│   │   ├── fastq
+│   │   │   └── test
+│   │   ├── fill-range
+│   │   ├── fraction.js
+│   │   │   ├── dist
+│   │   │   ├── examples
+│   │   │   ├── src
+│   │   │   └── tests
+│   │   ├── framer-motion
+│   │   │   ├── client
+│   │   │   ├── dist
+│   │   │   │   ├── cjs
+│   │   │   │   └── es
+│   │   │   │       ├── animation
+│   │   │   │       │   ├── animate
+│   │   │   │       │   ├── animators
+│   │   │   │       │   │   ├── drivers
+│   │   │   │       │   │   ├── utils
+│   │   │   │       │   │   └── waapi
+│   │   │   │       │   │       └── utils
+│   │   │   │       │   ├── generators
+│   │   │   │       │   │   ├── spring
+│   │   │   │       │   │   └── utils
+│   │   │   │       │   ├── hooks
+│   │   │   │       │   ├── interfaces
+│   │   │   │       │   ├── optimized-appear
+│   │   │   │       │   ├── sequence
+│   │   │   │       │   │   └── utils
+│   │   │   │       │   └── utils
+│   │   │   │       ├── components
+│   │   │   │       │   ├── AnimatePresence
+│   │   │   │       │   ├── LayoutGroup
+│   │   │   │       │   ├── LazyMotion
+│   │   │   │       │   ├── MotionConfig
+│   │   │   │       │   └── Reorder
+│   │   │   │       │       └── utils
+│   │   │   │       ├── context
+│   │   │   │       │   └── MotionContext
+│   │   │   │       ├── easing
+│   │   │   │       │   ├── modifiers
+│   │   │   │       │   └── utils
+│   │   │   │       ├── events
+│   │   │   │       ├── frameloop
+│   │   │   │       ├── gestures
+│   │   │   │       │   ├── drag
+│   │   │   │       │   │   └── utils
+│   │   │   │       │   └── pan
+│   │   │   │       ├── motion
+│   │   │   │       │   ├── features
+│   │   │   │       │   │   ├── animation
+│   │   │   │       │   │   ├── layout
+│   │   │   │       │   │   └── viewport
+│   │   │   │       │   └── utils
+│   │   │   │       ├── projection
+│   │   │   │       │   ├── animation
+│   │   │   │       │   ├── geometry
+│   │   │   │       │   ├── node
+│   │   │   │       │   ├── shared
+│   │   │   │       │   ├── styles
+│   │   │   │       │   └── utils
+│   │   │   │       ├── render
+│   │   │   │       │   ├── components
+│   │   │   │       │   │   ├── m
+│   │   │   │       │   │   └── motion
+│   │   │   │       │   ├── dom
+│   │   │   │       │   │   ├── resize
+│   │   │   │       │   │   ├── scroll
+│   │   │   │       │   │   │   └── offsets
+│   │   │   │       │   │   ├── utils
+│   │   │   │       │   │   ├── value-types
+│   │   │   │       │   │   └── viewport
+│   │   │   │       │   ├── html
+│   │   │   │       │   │   └── utils
+│   │   │   │       │   ├── object
+│   │   │   │       │   ├── svg
+│   │   │   │       │   │   └── utils
+│   │   │   │       │   └── utils
+│   │   │   │       ├── utils
+│   │   │   │       │   ├── mix
+│   │   │   │       │   ├── offsets
+│   │   │   │       │   └── reduced-motion
+│   │   │   │       └── value
+│   │   │   │           ├── scroll
+│   │   │   │           ├── types
+│   │   │   │           │   ├── color
+│   │   │   │           │   ├── complex
+│   │   │   │           │   ├── numbers
+│   │   │   │           │   └── utils
+│   │   │   │           ├── use-will-change
+│   │   │   │           └── utils
+│   │   │   ├── dom
+│   │   │   │   └── mini
+│   │   │   ├── m
+│   │   │   └── mini
+│   │   ├── function-bind
+│   │   │   └── test
+│   │   ├── glob-parent
+│   │   ├── hasown
+│   │   ├── @img
+│   │   │   ├── colour
+│   │   │   ├── sharp-libvips-linux-x64
+│   │   │   │   └── lib
+│   │   │   │       └── glib-2.0
+│   │   │   │           └── include
+│   │   │   ├── sharp-linux-x64
+│   │   │   │   └── lib
+│   │   │   └── sharp-wasm32
+│   │   │       └── lib
+│   │   ├── is-binary-path
+│   │   ├── is-core-module
+│   │   ├── is-extglob
+│   │   ├── is-glob
+│   │   ├── is-number
+│   │   ├── jiti
+│   │   │   ├── bin
+│   │   │   ├── dist
+│   │   │   │   └── plugins
+│   │   │   └── lib
+│   │   ├── @jridgewell
+│   │   │   ├── gen-mapping
+│   │   │   │   ├── dist
+│   │   │   │   │   └── types
+│   │   │   │   ├── src
+│   │   │   │   └── types
+│   │   │   ├── resolve-uri
+│   │   │   │   └── dist
+│   │   │   │       └── types
+│   │   │   ├── sourcemap-codec
+│   │   │   │   ├── dist
+│   │   │   │   ├── src
+│   │   │   │   └── types
+│   │   │   └── trace-mapping
+│   │   │       ├── dist
+│   │   │       ├── src
+│   │   │       └── types
+│   │   ├── js-tokens
+│   │   ├── lilconfig
+│   │   │   └── src
+│   │   ├── lines-and-columns
+│   │   │   └── build
+│   │   ├── loose-envify
+│   │   ├── lucide-react
+│   │   │   └── dist
+│   │   │       ├── cjs
+│   │   │       ├── esm
+│   │   │       │   ├── icons
+│   │   │       │   └── shared
+│   │   │       │       └── src
+│   │   │       └── umd
+│   │   ├── merge2
+│   │   ├── micromatch
+│   │   ├── motion-dom
+│   │   │   └── dist
+│   │   │       ├── cjs
+│   │   │       └── es
+│   │   │           ├── animation
+│   │   │           │   ├── controls
+│   │   │           │   ├── generators
+│   │   │           │   │   └── utils
+│   │   │           │   ├── utils
+│   │   │           │   └── waapi
+│   │   │           │       └── utils
+│   │   │           ├── gestures
+│   │   │           │   ├── drag
+│   │   │           │   │   └── state
+│   │   │           │   ├── press
+│   │   │           │   │   └── utils
+│   │   │           │   └── utils
+│   │   │           ├── utils
+│   │   │           │   └── supports
+│   │   │           └── view
+│   │   │               └── utils
+│   │   ├── motion-utils
+│   │   │   └── dist
+│   │   │       ├── cjs
+│   │   │       └── es
+│   │   ├── mz
+│   │   ├── nanoid
+│   │   │   ├── async
+│   │   │   ├── bin
+│   │   │   ├── non-secure
+│   │   │   └── url-alphabet
+│   │   ├── @next
+│   │   │   ├── env
+│   │   │   │   └── dist
+│   │   │   └── swc-linux-x64-gnu
+│   │   ├── next
+│   │   │   ├── analyze
+│   │   │   ├── compat
+│   │   │   ├── dist
+│   │   │   │   ├── agent-feedback
+│   │   │   │   ├── api
+│   │   │   │   ├── bin
+│   │   │   │   ├── build
+│   │   │   │   │   ├── adapter
+│   │   │   │   │   ├── analysis
+│   │   │   │   │   ├── analyze
+│   │   │   │   │   ├── babel
+│   │   │   │   │   │   ├── loader
+│   │   │   │   │   │   └── plugins
+│   │   │   │   │   ├── jest
+│   │   │   │   │   │   └── __mocks__
+│   │   │   │   │   ├── manifests
+│   │   │   │   │   │   └── formatter
+│   │   │   │   │   ├── next-config-ts
+│   │   │   │   │   ├── output
+│   │   │   │   │   ├── polyfills
+│   │   │   │   │   │   ├── fetch
+│   │   │   │   │   │   └── object.assign
+│   │   │   │   │   ├── segment-config
+│   │   │   │   │   │   ├── app
+│   │   │   │   │   │   ├── middleware
+│   │   │   │   │   │   └── pages
+│   │   │   │   │   ├── static-paths
+│   │   │   │   │   │   └── app
+│   │   │   │   │   ├── swc
+│   │   │   │   │   ├── templates
+│   │   │   │   │   ├── turbopack-analyze
+│   │   │   │   │   ├── turbopack-build
+│   │   │   │   │   ├── turborepo-access-trace
+│   │   │   │   │   ├── webpack
+│   │   │   │   │   │   ├── alias
+│   │   │   │   │   │   ├── config
+│   │   │   │   │   │   │   └── blocks
+│   │   │   │   │   │   │       ├── css
+│   │   │   │   │   │   │       │   └── loaders
+│   │   │   │   │   │   │       └── images
+│   │   │   │   │   │   ├── loaders
+│   │   │   │   │   │   │   ├── css-loader
+│   │   │   │   │   │   │   │   └── src
+│   │   │   │   │   │   │   │       ├── plugins
+│   │   │   │   │   │   │   │       └── runtime
+│   │   │   │   │   │   │   ├── devtool
+│   │   │   │   │   │   │   ├── lightningcss-loader
+│   │   │   │   │   │   │   │   └── src
+│   │   │   │   │   │   │   ├── metadata
+│   │   │   │   │   │   │   ├── next-app-loader
+│   │   │   │   │   │   │   ├── next-edge-app-route-loader
+│   │   │   │   │   │   │   ├── next-edge-ssr-loader
+│   │   │   │   │   │   │   ├── next-flight-loader
+│   │   │   │   │   │   │   ├── next-font-loader
+│   │   │   │   │   │   │   ├── next-image-loader
+│   │   │   │   │   │   │   ├── next-route-loader
+│   │   │   │   │   │   │   ├── next-style-loader
+│   │   │   │   │   │   │   │   └── runtime
+│   │   │   │   │   │   │   ├── postcss-loader
+│   │   │   │   │   │   │   │   └── src
+│   │   │   │   │   │   │   └── resolve-url-loader
+│   │   │   │   │   │   │       └── lib
+│   │   │   │   │   │   └── plugins
+│   │   │   │   │   │       ├── minify-webpack-plugin
+│   │   │   │   │   │       │   └── src
+│   │   │   │   │   │       ├── next-types-plugin
+│   │   │   │   │   │       ├── telemetry-plugin
+│   │   │   │   │   │       └── wellknown-errors-plugin
+│   │   │   │   │   ├── webpack-build
+│   │   │   │   │   └── webpack-config-rules
+│   │   │   │   ├── bundle-analyzer
+│   │   │   │   │   ├── analyze
+│   │   │   │   │   ├── compare
+│   │   │   │   │   ├── _next
+│   │   │   │   │   │   └── static
+│   │   │   │   │   │       ├── chunks
+│   │   │   │   │   │       └── HXklLiVSkDhUiou88A9LT
+│   │   │   │   │   └── _not-found
+│   │   │   │   ├── cli
+│   │   │   │   │   └── internal
+│   │   │   │   ├── client
+│   │   │   │   │   ├── app-dir
+│   │   │   │   │   ├── compat
+│   │   │   │   │   ├── components
+│   │   │   │   │   │   ├── builtin
+│   │   │   │   │   │   ├── errors
+│   │   │   │   │   │   ├── http-access-fallback
+│   │   │   │   │   │   ├── instant-validation
+│   │   │   │   │   │   ├── router-reducer
+│   │   │   │   │   │   │   └── reducers
+│   │   │   │   │   │   ├── segment-cache
+│   │   │   │   │   │   └── styles
+│   │   │   │   │   ├── dev
+│   │   │   │   │   │   ├── error-overlay
+│   │   │   │   │   │   └── hot-reloader
+│   │   │   │   │   │       ├── app
+│   │   │   │   │   │       └── pages
+│   │   │   │   │   ├── legacy
+│   │   │   │   │   ├── lib
+│   │   │   │   │   ├── portal
+│   │   │   │   │   ├── react-client-callbacks
+│   │   │   │   │   ├── request
+│   │   │   │   │   └── tracing
+│   │   │   │   ├── compiled
+│   │   │   │   │   ├── acorn
+│   │   │   │   │   ├── anser
+│   │   │   │   │   ├── assert
+│   │   │   │   │   ├── async-retry
+│   │   │   │   │   ├── async-sema
+│   │   │   │   │   ├── @babel
+│   │   │   │   │   │   └── runtime
+│   │   │   │   │   │       ├── helpers
+│   │   │   │   │   │       │   └── esm
+│   │   │   │   │   │       └── regenerator
+│   │   │   │   │   ├── babel
+│   │   │   │   │   ├── babel-packages
+│   │   │   │   │   ├── browserify-zlib
+│   │   │   │   │   ├── browserslist
+│   │   │   │   │   ├── buffer
+│   │   │   │   │   ├── busboy
+│   │   │   │   │   ├── bytes
+│   │   │   │   │   ├── ci-info
+│   │   │   │   │   ├── client-only
+│   │   │   │   │   ├── cli-select
+│   │   │   │   │   ├── commander
+│   │   │   │   │   ├── comment-json
+│   │   │   │   │   ├── compression
+│   │   │   │   │   ├── conf
+│   │   │   │   │   ├── constants-browserify
+│   │   │   │   │   ├── content-disposition
+│   │   │   │   │   ├── content-type
+│   │   │   │   │   ├── cookie
+│   │   │   │   │   ├── cross-spawn
+│   │   │   │   │   ├── crypto-browserify
+│   │   │   │   │   ├── css.escape
+│   │   │   │   │   ├── cssnano-simple
+│   │   │   │   │   ├── data-uri-to-buffer
+│   │   │   │   │   ├── debug
+│   │   │   │   │   ├── devalue
+│   │   │   │   │   ├── domain-browser
+│   │   │   │   │   ├── @edge-runtime
+│   │   │   │   │   │   ├── cookies
+│   │   │   │   │   │   ├── ponyfill
+│   │   │   │   │   │   └── primitives
+│   │   │   │   │   ├── edge-runtime
+│   │   │   │   │   ├── events
+│   │   │   │   │   ├── fast-jwt
+│   │   │   │   │   ├── find-up
+│   │   │   │   │   ├── fresh
+│   │   │   │   │   ├── glob
+│   │   │   │   │   ├── gzip-size
+│   │   │   │   │   ├── @hapi
+│   │   │   │   │   │   └── accept
+│   │   │   │   │   ├── hash.js
+│   │   │   │   │   │   └── sha256
+│   │   │   │   │   ├── http-proxy-agent
+│   │   │   │   │   ├── https-browserify
+│   │   │   │   │   ├── https-proxy-agent
+│   │   │   │   │   ├── httpxy
+│   │   │   │   │   ├── icss-utils
+│   │   │   │   │   ├── ignore-loader
+│   │   │   │   │   ├── image-detector
+│   │   │   │   │   ├── image-size
+│   │   │   │   │   ├── ipaddr.js
+│   │   │   │   │   ├── is-animated
+│   │   │   │   │   ├── is-docker
+│   │   │   │   │   ├── is-wsl
+│   │   │   │   │   ├── jest-worker
+│   │   │   │   │   ├── json5
+│   │   │   │   │   ├── loader-runner
+│   │   │   │   │   ├── loader-utils2
+│   │   │   │   │   ├── loader-utils3
+│   │   │   │   │   ├── lodash.curry
+│   │   │   │   │   ├── lru-cache
+│   │   │   │   │   ├── mini-css-extract-plugin
+│   │   │   │   │   │   └── hmr
+│   │   │   │   │   ├── @modelcontextprotocol
+│   │   │   │   │   │   └── sdk
+│   │   │   │   │   │       └── server
+│   │   │   │   │   ├── @mswjs
+│   │   │   │   │   │   └── interceptors
+│   │   │   │   │   │       └── ClientRequest
+│   │   │   │   │   │           └── llhttp
+│   │   │   │   │   ├── nanoid
+│   │   │   │   │   ├── @napi-rs
+│   │   │   │   │   │   └── triples
+│   │   │   │   │   ├── native-url
+│   │   │   │   │   ├── neo-async
+│   │   │   │   │   ├── @next
+│   │   │   │   │   │   ├── font
+│   │   │   │   │   │   │   ├── dist
+│   │   │   │   │   │   │   │   ├── fontkit
+│   │   │   │   │   │   │   │   ├── google
+│   │   │   │   │   │   │   │   └── local
+│   │   │   │   │   │   │   ├── google
+│   │   │   │   │   │   │   └── local
+│   │   │   │   │   │   └── react-refresh-utils
+│   │   │   │   │   │       └── dist
+│   │   │   │   │   │           └── internal
+│   │   │   │   │   ├── next-devtools
+│   │   │   │   │   ├── next-server
+│   │   │   │   │   ├── node-html-parser
+│   │   │   │   │   ├── @opentelemetry
+│   │   │   │   │   │   └── api
+│   │   │   │   │   ├── ora
+│   │   │   │   │   ├── os-browserify
+│   │   │   │   │   ├── path-browserify
+│   │   │   │   │   ├── path-to-regexp
+│   │   │   │   │   ├── picomatch
+│   │   │   │   │   ├── p-limit
+│   │   │   │   │   ├── postcss-flexbugs-fixes
+│   │   │   │   │   ├── postcss-modules-extract-imports
+│   │   │   │   │   ├── postcss-modules-local-by-default
+│   │   │   │   │   ├── postcss-modules-scope
+│   │   │   │   │   ├── postcss-modules-values
+│   │   │   │   │   ├── postcss-plugin-stub-for-cssnano-simple
+│   │   │   │   │   ├── postcss-preset-env
+│   │   │   │   │   ├── postcss-safe-parser
+│   │   │   │   │   ├── postcss-scss
+│   │   │   │   │   ├── postcss-value-parser
+│   │   │   │   │   ├── p-queue
+│   │   │   │   │   ├── process
+│   │   │   │   │   ├── punycode
+│   │   │   │   │   ├── querystring-es3
+│   │   │   │   │   ├── raw-body
+│   │   │   │   │   ├── react
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── react-dom
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── react-dom-experimental
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── react-experimental
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── react-is
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── react-refresh
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── react-server-dom-turbopack
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── react-server-dom-turbopack-experimental
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── react-server-dom-webpack
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── react-server-dom-webpack-experimental
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── regenerator-runtime
+│   │   │   │   │   ├── safe-stable-stringify
+│   │   │   │   │   ├── sass-loader
+│   │   │   │   │   ├── scheduler
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── scheduler-experimental
+│   │   │   │   │   │   └── cjs
+│   │   │   │   │   ├── schema-utils2
+│   │   │   │   │   ├── schema-utils3
+│   │   │   │   │   ├── semver
+│   │   │   │   │   ├── send
+│   │   │   │   │   ├── serve-handler
+│   │   │   │   │   ├── server-only
+│   │   │   │   │   ├── setimmediate
+│   │   │   │   │   ├── shell-quote
+│   │   │   │   │   ├── source-map
+│   │   │   │   │   ├── source-map08
+│   │   │   │   │   ├── stacktrace-parser
+│   │   │   │   │   ├── stream-browserify
+│   │   │   │   │   ├── stream-http
+│   │   │   │   │   ├── string_decoder
+│   │   │   │   │   ├── string-hash
+│   │   │   │   │   ├── strip-ansi
+│   │   │   │   │   ├── superstruct
+│   │   │   │   │   ├── tar
+│   │   │   │   │   ├── terser
+│   │   │   │   │   ├── text-table
+│   │   │   │   │   ├── timers-browserify
+│   │   │   │   │   ├── tty-browserify
+│   │   │   │   │   ├── ua-parser-js
+│   │   │   │   │   ├── unistore
+│   │   │   │   │   ├── util
+│   │   │   │   │   ├── @vercel
+│   │   │   │   │   │   ├── blob
+│   │   │   │   │   │   ├── detect-agent
+│   │   │   │   │   │   ├── nft
+│   │   │   │   │   │   ├── og
+│   │   │   │   │   │   │   └── satori
+│   │   │   │   │   │   └── routing-utils
+│   │   │   │   │   ├── vm-browserify
+│   │   │   │   │   ├── watchpack
+│   │   │   │   │   ├── webpack
+│   │   │   │   │   ├── webpack-sources1
+│   │   │   │   │   ├── webpack-sources3
+│   │   │   │   │   ├── web-vitals
+│   │   │   │   │   ├── web-vitals-attribution
+│   │   │   │   │   ├── write-file-atomic
+│   │   │   │   │   ├── ws
+│   │   │   │   │   ├── zod
+│   │   │   │   │   └── zod-validation-error
+│   │   │   │   ├── diagnostics
+│   │   │   │   ├── docs
+│   │   │   │   │   ├── 01-app
+│   │   │   │   │   │   ├── 01-getting-started
+│   │   │   │   │   │   ├── 02-guides
+│   │   │   │   │   │   │   ├── client-side-data-fetching
+│   │   │   │   │   │   │   ├── migrating
+│   │   │   │   │   │   │   ├── testing
+│   │   │   │   │   │   │   └── upgrading
+│   │   │   │   │   │   └── 03-api-reference
+│   │   │   │   │   │       ├── 01-directives
+│   │   │   │   │   │       ├── 02-components
+│   │   │   │   │   │       ├── 03-file-conventions
+│   │   │   │   │   │       │   ├── 01-metadata
+│   │   │   │   │   │       │   └── 02-route-segment-config
+│   │   │   │   │   │       ├── 04-functions
+│   │   │   │   │   │       ├── 05-config
+│   │   │   │   │   │       │   └── 01-next-config-js
+│   │   │   │   │   │       ├── 06-cli
+│   │   │   │   │   │       └── 07-adapters
+│   │   │   │   │   ├── 02-pages
+│   │   │   │   │   │   ├── 01-getting-started
+│   │   │   │   │   │   ├── 02-guides
+│   │   │   │   │   │   │   ├── migrating
+│   │   │   │   │   │   │   ├── testing
+│   │   │   │   │   │   │   └── upgrading
+│   │   │   │   │   │   ├── 03-building-your-application
+│   │   │   │   │   │   │   ├── 01-routing
+│   │   │   │   │   │   │   ├── 02-rendering
+│   │   │   │   │   │   │   ├── 03-data-fetching
+│   │   │   │   │   │   │   └── 06-configuring
+│   │   │   │   │   │   └── 04-api-reference
+│   │   │   │   │   │       ├── 01-components
+│   │   │   │   │   │       ├── 02-file-conventions
+│   │   │   │   │   │       ├── 03-functions
+│   │   │   │   │   │       ├── 04-config
+│   │   │   │   │   │       │   └── 01-next-config-js
+│   │   │   │   │   │       ├── 05-cli
+│   │   │   │   │   │       └── 06-adapters
+│   │   │   │   │   ├── 03-architecture
+│   │   │   │   │   └── 04-community
+│   │   │   │   ├── esm
+│   │   │   │   │   ├── api
+│   │   │   │   │   ├── build
+│   │   │   │   │   │   ├── adapter
+│   │   │   │   │   │   ├── analysis
+│   │   │   │   │   │   ├── analyze
+│   │   │   │   │   │   ├── babel
+│   │   │   │   │   │   │   ├── loader
+│   │   │   │   │   │   │   └── plugins
+│   │   │   │   │   │   ├── manifests
+│   │   │   │   │   │   │   └── formatter
+│   │   │   │   │   │   ├── next-config-ts
+│   │   │   │   │   │   ├── output
+│   │   │   │   │   │   ├── polyfills
+│   │   │   │   │   │   │   ├── fetch
+│   │   │   │   │   │   │   └── object.assign
+│   │   │   │   │   │   ├── segment-config
+│   │   │   │   │   │   │   ├── app
+│   │   │   │   │   │   │   ├── middleware
+│   │   │   │   │   │   │   └── pages
+│   │   │   │   │   │   ├── static-paths
+│   │   │   │   │   │   │   └── app
+│   │   │   │   │   │   ├── swc
+│   │   │   │   │   │   ├── templates
+│   │   │   │   │   │   ├── turbopack-analyze
+│   │   │   │   │   │   ├── turbopack-build
+│   │   │   │   │   │   ├── turborepo-access-trace
+│   │   │   │   │   │   ├── webpack
+│   │   │   │   │   │   │   ├── alias
+│   │   │   │   │   │   │   ├── config
+│   │   │   │   │   │   │   │   └── blocks
+│   │   │   │   │   │   │   │       ├── css
+│   │   │   │   │   │   │   │       │   └── loaders
+│   │   │   │   │   │   │   │       └── images
+│   │   │   │   │   │   │   ├── loaders
+│   │   │   │   │   │   │   │   ├── css-loader
+│   │   │   │   │   │   │   │   │   └── src
+│   │   │   │   │   │   │   │   │       ├── plugins
+│   │   │   │   │   │   │   │   │       └── runtime
+│   │   │   │   │   │   │   │   ├── devtool
+│   │   │   │   │   │   │   │   ├── lightningcss-loader
+│   │   │   │   │   │   │   │   │   └── src
+│   │   │   │   │   │   │   │   ├── metadata
+│   │   │   │   │   │   │   │   ├── next-app-loader
+│   │   │   │   │   │   │   │   ├── next-edge-app-route-loader
+│   │   │   │   │   │   │   │   ├── next-edge-ssr-loader
+│   │   │   │   │   │   │   │   ├── next-flight-loader
+│   │   │   │   │   │   │   │   ├── next-font-loader
+│   │   │   │   │   │   │   │   ├── next-image-loader
+│   │   │   │   │   │   │   │   ├── next-route-loader
+│   │   │   │   │   │   │   │   ├── next-style-loader
+│   │   │   │   │   │   │   │   │   └── runtime
+│   │   │   │   │   │   │   │   ├── postcss-loader
+│   │   │   │   │   │   │   │   │   └── src
+│   │   │   │   │   │   │   │   └── resolve-url-loader
+│   │   │   │   │   │   │   │       └── lib
+│   │   │   │   │   │   │   └── plugins
+│   │   │   │   │   │   │       ├── minify-webpack-plugin
+│   │   │   │   │   │   │       │   └── src
+│   │   │   │   │   │   │       ├── next-types-plugin
+│   │   │   │   │   │   │       ├── telemetry-plugin
+│   │   │   │   │   │   │       └── wellknown-errors-plugin
+│   │   │   │   │   │   ├── webpack-build
+│   │   │   │   │   │   └── webpack-config-rules
+│   │   │   │   │   ├── client
+│   │   │   │   │   │   ├── app-dir
+│   │   │   │   │   │   ├── compat
+│   │   │   │   │   │   ├── components
+│   │   │   │   │   │   │   ├── builtin
+│   │   │   │   │   │   │   ├── errors
+│   │   │   │   │   │   │   ├── http-access-fallback
+│   │   │   │   │   │   │   ├── instant-validation
+│   │   │   │   │   │   │   ├── router-reducer
+│   │   │   │   │   │   │   │   └── reducers
+│   │   │   │   │   │   │   ├── segment-cache
+│   │   │   │   │   │   │   └── styles
+│   │   │   │   │   │   ├── dev
+│   │   │   │   │   │   │   ├── error-overlay
+│   │   │   │   │   │   │   └── hot-reloader
+│   │   │   │   │   │   │       ├── app
+│   │   │   │   │   │   │       └── pages
+│   │   │   │   │   │   ├── legacy
+│   │   │   │   │   │   ├── lib
+│   │   │   │   │   │   ├── portal
+│   │   │   │   │   │   ├── react-client-callbacks
+│   │   │   │   │   │   ├── request
+│   │   │   │   │   │   └── tracing
+│   │   │   │   │   ├── export
+│   │   │   │   │   │   ├── helpers
+│   │   │   │   │   │   └── routes
+│   │   │   │   │   ├── lib
+│   │   │   │   │   │   ├── framework
+│   │   │   │   │   │   ├── fs
+│   │   │   │   │   │   ├── helpers
+│   │   │   │   │   │   ├── memory
+│   │   │   │   │   │   ├── metadata
+│   │   │   │   │   │   │   ├── generate
+│   │   │   │   │   │   │   ├── resolvers
+│   │   │   │   │   │   │   └── types
+│   │   │   │   │   │   ├── typescript
+│   │   │   │   │   │   └── upgrade
+│   │   │   │   │   ├── next-devtools
+│   │   │   │   │   │   ├── server
+│   │   │   │   │   │   │   └── font
+│   │   │   │   │   │   ├── shared
+│   │   │   │   │   │   └── userspace
+│   │   │   │   │   │       ├── app
+│   │   │   │   │   │       │   └── errors
+│   │   │   │   │   │       └── pages
+│   │   │   │   │   ├── pages
+│   │   │   │   │   ├── server
+│   │   │   │   │   │   ├── after
+│   │   │   │   │   │   ├── api-utils
+│   │   │   │   │   │   │   └── node
+│   │   │   │   │   │   ├── app-render
+│   │   │   │   │   │   │   ├── instant-validation
+│   │   │   │   │   │   │   ├── metadata-insertion
+│   │   │   │   │   │   │   ├── module-loading
+│   │   │   │   │   │   │   ├── rsc
+│   │   │   │   │   │   │   └── segment-config
+│   │   │   │   │   │   ├── async-storage
+│   │   │   │   │   │   ├── base-http
+│   │   │   │   │   │   ├── dev
+│   │   │   │   │   │   │   └── browser-logs
+│   │   │   │   │   │   ├── image-optimizer
+│   │   │   │   │   │   ├── instrumentation
+│   │   │   │   │   │   ├── lib
+│   │   │   │   │   │   │   ├── cache-handlers
+│   │   │   │   │   │   │   ├── experimental
+│   │   │   │   │   │   │   ├── incremental-cache
+│   │   │   │   │   │   │   ├── module-loader
+│   │   │   │   │   │   │   ├── router-utils
+│   │   │   │   │   │   │   ├── server-ipc
+│   │   │   │   │   │   │   └── trace
+│   │   │   │   │   │   ├── mcp
+│   │   │   │   │   │   │   └── tools
+│   │   │   │   │   │   │       └── utils
+│   │   │   │   │   │   ├── node-environment-extensions
+│   │   │   │   │   │   ├── normalizers
+│   │   │   │   │   │   │   ├── built
+│   │   │   │   │   │   │   │   ├── app
+│   │   │   │   │   │   │   │   └── pages
+│   │   │   │   │   │   │   └── request
+│   │   │   │   │   │   ├── og
+│   │   │   │   │   │   ├── request
+│   │   │   │   │   │   ├── response-cache
+│   │   │   │   │   │   ├── resume-data-cache
+│   │   │   │   │   │   ├── route-definitions
+│   │   │   │   │   │   ├── route-matches
+│   │   │   │   │   │   ├── route-modules
+│   │   │   │   │   │   │   ├── app-page
+│   │   │   │   │   │   │   │   ├── helpers
+│   │   │   │   │   │   │   │   └── vendored
+│   │   │   │   │   │   │   │       ├── contexts
+│   │   │   │   │   │   │   │       ├── rsc
+│   │   │   │   │   │   │   │       └── ssr
+│   │   │   │   │   │   │   ├── app-route
+│   │   │   │   │   │   │   │   └── helpers
+│   │   │   │   │   │   │   ├── pages
+│   │   │   │   │   │   │   │   ├── builtin
+│   │   │   │   │   │   │   │   └── vendored
+│   │   │   │   │   │   │   │       └── contexts
+│   │   │   │   │   │   │   └── pages-api
+│   │   │   │   │   │   ├── stream-utils
+│   │   │   │   │   │   ├── typescript
+│   │   │   │   │   │   │   └── rules
+│   │   │   │   │   │   ├── use-cache
+│   │   │   │   │   │   └── web
+│   │   │   │   │   │       ├── exports
+│   │   │   │   │   │       ├── sandbox
+│   │   │   │   │   │       └── spec-extension
+│   │   │   │   │   │           └── adapters
+│   │   │   │   │   └── shared
+│   │   │   │   │       └── lib
+│   │   │   │   │           ├── errors
+│   │   │   │   │           ├── i18n
+│   │   │   │   │           ├── isomorphic
+│   │   │   │   │           ├── lazy-dynamic
+│   │   │   │   │           ├── page-path
+│   │   │   │   │           ├── router
+│   │   │   │   │           │   ├── routes
+│   │   │   │   │           │   └── utils
+│   │   │   │   │           ├── segment-cache
+│   │   │   │   │           ├── turbopack
+│   │   │   │   │           └── utils
+│   │   │   │   ├── experimental
+│   │   │   │   │   ├── testing
+│   │   │   │   │   │   └── server
+│   │   │   │   │   └── testmode
+│   │   │   │   │       ├── playwright
+│   │   │   │   │       └── proxy
+│   │   │   │   ├── export
+│   │   │   │   │   ├── helpers
+│   │   │   │   │   └── routes
+│   │   │   │   ├── lib
+│   │   │   │   │   ├── framework
+│   │   │   │   │   ├── fs
+│   │   │   │   │   ├── helpers
+│   │   │   │   │   ├── memory
+│   │   │   │   │   ├── metadata
+│   │   │   │   │   │   ├── generate
+│   │   │   │   │   │   ├── resolvers
+│   │   │   │   │   │   └── types
+│   │   │   │   │   ├── typescript
+│   │   │   │   │   └── upgrade
+│   │   │   │   ├── next-devtools
+│   │   │   │   │   ├── dev-overlay
+│   │   │   │   │   │   ├── components
+│   │   │   │   │   │   │   ├── call-stack
+│   │   │   │   │   │   │   ├── call-stack-frame
+│   │   │   │   │   │   │   ├── code-frame
+│   │   │   │   │   │   │   ├── copy-button
+│   │   │   │   │   │   │   ├── devtools-indicator
+│   │   │   │   │   │   │   │   └── hooks
+│   │   │   │   │   │   │   ├── devtools-panel
+│   │   │   │   │   │   │   │   └── resize
+│   │   │   │   │   │   │   ├── dialog
+│   │   │   │   │   │   │   ├── errors
+│   │   │   │   │   │   │   │   ├── dev-tools-indicator
+│   │   │   │   │   │   │   │   │   └── dev-tools-info
+│   │   │   │   │   │   │   │   ├── dialog
+│   │   │   │   │   │   │   │   ├── environment-name-label
+│   │   │   │   │   │   │   │   ├── error-message
+│   │   │   │   │   │   │   │   ├── error-overlay
+│   │   │   │   │   │   │   │   ├── error-overlay-call-stack
+│   │   │   │   │   │   │   │   ├── error-overlay-layout
+│   │   │   │   │   │   │   │   ├── error-overlay-nav
+│   │   │   │   │   │   │   │   ├── error-overlay-pagination
+│   │   │   │   │   │   │   │   ├── error-overlay-toolbar
+│   │   │   │   │   │   │   │   ├── error-type-label
+│   │   │   │   │   │   │   │   └── overlay
+│   │   │   │   │   │   │   ├── hot-linked-text
+│   │   │   │   │   │   │   ├── hydration-diff
+│   │   │   │   │   │   │   ├── instant
+│   │   │   │   │   │   │   ├── instant-navs
+│   │   │   │   │   │   │   ├── overlay
+│   │   │   │   │   │   │   ├── overview
+│   │   │   │   │   │   │   ├── request-insights
+│   │   │   │   │   │   │   ├── resizer
+│   │   │   │   │   │   │   ├── terminal
+│   │   │   │   │   │   │   ├── toast
+│   │   │   │   │   │   │   ├── tooltip
+│   │   │   │   │   │   │   ├── version-staleness-info
+│   │   │   │   │   │   │   └── vulnerability-insight
+│   │   │   │   │   │   ├── container
+│   │   │   │   │   │   │   └── runtime-error
+│   │   │   │   │   │   ├── font
+│   │   │   │   │   │   ├── hooks
+│   │   │   │   │   │   ├── icons
+│   │   │   │   │   │   ├── menu
+│   │   │   │   │   │   ├── panel
+│   │   │   │   │   │   ├── styles
+│   │   │   │   │   │   └── utils
+│   │   │   │   │   ├── server
+│   │   │   │   │   │   └── font
+│   │   │   │   │   ├── shared
+│   │   │   │   │   └── userspace
+│   │   │   │   │       ├── app
+│   │   │   │   │       │   └── errors
+│   │   │   │   │       └── pages
+│   │   │   │   ├── pages
+│   │   │   │   ├── server
+│   │   │   │   │   ├── after
+│   │   │   │   │   ├── api-utils
+│   │   │   │   │   │   └── node
+│   │   │   │   │   ├── app-render
+│   │   │   │   │   │   ├── instant-validation
+│   │   │   │   │   │   ├── metadata-insertion
+│   │   │   │   │   │   ├── module-loading
+│   │   │   │   │   │   ├── rsc
+│   │   │   │   │   │   └── segment-config
+│   │   │   │   │   ├── async-storage
+│   │   │   │   │   ├── base-http
+│   │   │   │   │   ├── dev
+│   │   │   │   │   │   └── browser-logs
+│   │   │   │   │   ├── image-optimizer
+│   │   │   │   │   ├── instrumentation
+│   │   │   │   │   ├── lib
+│   │   │   │   │   │   ├── cache-handlers
+│   │   │   │   │   │   ├── experimental
+│   │   │   │   │   │   ├── incremental-cache
+│   │   │   │   │   │   ├── module-loader
+│   │   │   │   │   │   ├── router-utils
+│   │   │   │   │   │   ├── server-ipc
+│   │   │   │   │   │   └── trace
+│   │   │   │   │   ├── mcp
+│   │   │   │   │   │   └── tools
+│   │   │   │   │   │       └── utils
+│   │   │   │   │   ├── node-environment-extensions
+│   │   │   │   │   ├── normalizers
+│   │   │   │   │   │   ├── built
+│   │   │   │   │   │   │   ├── app
+│   │   │   │   │   │   │   └── pages
+│   │   │   │   │   │   └── request
+│   │   │   │   │   ├── og
+│   │   │   │   │   ├── request
+│   │   │   │   │   ├── response-cache
+│   │   │   │   │   ├── resume-data-cache
+│   │   │   │   │   ├── route-definitions
+│   │   │   │   │   ├── route-matches
+│   │   │   │   │   ├── route-modules
+│   │   │   │   │   │   ├── app-page
+│   │   │   │   │   │   │   ├── helpers
+│   │   │   │   │   │   │   └── vendored
+│   │   │   │   │   │   │       ├── contexts
+│   │   │   │   │   │   │       ├── rsc
+│   │   │   │   │   │   │       └── ssr
+│   │   │   │   │   │   ├── app-route
+│   │   │   │   │   │   │   └── helpers
+│   │   │   │   │   │   ├── pages
+│   │   │   │   │   │   │   ├── builtin
+│   │   │   │   │   │   │   └── vendored
+│   │   │   │   │   │   │       └── contexts
+│   │   │   │   │   │   └── pages-api
+│   │   │   │   │   ├── stream-utils
+│   │   │   │   │   ├── typescript
+│   │   │   │   │   │   └── rules
+│   │   │   │   │   ├── use-cache
+│   │   │   │   │   └── web
+│   │   │   │   │       ├── exports
+│   │   │   │   │       ├── sandbox
+│   │   │   │   │       └── spec-extension
+│   │   │   │   │           └── adapters
+│   │   │   │   ├── shared
+│   │   │   │   │   └── lib
+│   │   │   │   │       ├── errors
+│   │   │   │   │       ├── i18n
+│   │   │   │   │       ├── isomorphic
+│   │   │   │   │       ├── lazy-dynamic
+│   │   │   │   │       ├── page-path
+│   │   │   │   │       ├── router
+│   │   │   │   │       │   ├── routes
+│   │   │   │   │       │   └── utils
+│   │   │   │   │       ├── segment-cache
+│   │   │   │   │       ├── turbopack
+│   │   │   │   │       └── utils
+│   │   │   │   ├── styled-jsx
+│   │   │   │   │   └── types
+│   │   │   │   ├── telemetry
+│   │   │   │   │   └── events
+│   │   │   │   └── trace
+│   │   │   │       └── report
+│   │   │   ├── experimental
+│   │   │   │   ├── testing
+│   │   │   │   └── testmode
+│   │   │   │       └── playwright
+│   │   │   ├── font
+│   │   │   │   ├── google
+│   │   │   │   └── local
+│   │   │   ├── image-types
+│   │   │   ├── legacy
+│   │   │   ├── navigation-types
+│   │   │   │   └── compat
+│   │   │   ├── node_modules
+│   │   │   │   └── postcss
+│   │   │   │       └── lib
+│   │   │   └── types
+│   │   ├── @nodelib
+│   │   │   ├── fs.scandir
+│   │   │   │   └── out
+│   │   │   │       ├── adapters
+│   │   │   │       ├── providers
+│   │   │   │       ├── types
+│   │   │   │       └── utils
+│   │   │   ├── fs.stat
+│   │   │   │   └── out
+│   │   │   │       ├── adapters
+│   │   │   │       ├── providers
+│   │   │   │       └── types
+│   │   │   └── fs.walk
+│   │   │       └── out
+│   │   │           ├── providers
+│   │   │           ├── readers
+│   │   │           └── types
+│   │   ├── node-releases
+│   │   │   └── data
+│   │   │       ├── processed
+│   │   │       └── release-schedule
+│   │   ├── normalize-path
+│   │   ├── object-assign
+│   │   ├── object-hash
+│   │   │   └── dist
+│   │   ├── path-parse
+│   │   ├── picocolors
+│   │   ├── picomatch
+│   │   │   └── lib
+│   │   ├── pirates
+│   │   │   └── lib
+│   │   ├── postcss
+│   │   │   └── lib
+│   │   ├── postcss-import
+│   │   │   └── lib
+│   │   ├── postcss-js
+│   │   ├── postcss-load-config
+│   │   │   └── src
+│   │   ├── postcss-nested
+│   │   ├── postcss-selector-parser
+│   │   │   └── dist
+│   │   │       ├── selectors
+│   │   │       └── util
+│   │   ├── postcss-value-parser
+│   │   │   └── lib
+│   │   ├── queue-microtask
+│   │   ├── react
+│   │   │   ├── cjs
+│   │   │   └── umd
+│   │   ├── react-dom
+│   │   │   ├── cjs
+│   │   │   └── umd
+│   │   ├── read-cache
+│   │   ├── readdirp
+│   │   ├── resolve
+│   │   │   ├── bin
+│   │   │   ├── example
+│   │   │   ├── lib
+│   │   │   └── test
+│   │   │       ├── dotdot
+│   │   │       │   └── abc
+│   │   │       ├── module_dir
+│   │   │       │   ├── xmodules
+│   │   │       │   │   └── aaa
+│   │   │       │   ├── ymodules
+│   │   │       │   │   └── aaa
+│   │   │       │   └── zmodules
+│   │   │       │       └── bbb
+│   │   │       ├── node_path
+│   │   │       │   ├── x
+│   │   │       │   │   ├── aaa
+│   │   │       │   │   └── ccc
+│   │   │       │   └── y
+│   │   │       │       ├── bbb
+│   │   │       │       └── ccc
+│   │   │       ├── pathfilter
+│   │   │       │   └── deep_ref
+│   │   │       ├── precedence
+│   │   │       │   ├── aaa
+│   │   │       │   └── bbb
+│   │   │       ├── resolver
+│   │   │       │   ├── baz
+│   │   │       │   ├── browser_field
+│   │   │       │   ├── dot_main
+│   │   │       │   ├── dot_slash_main
+│   │   │       │   ├── false_main
+│   │   │       │   ├── incorrect_main
+│   │   │       │   ├── invalid_main
+│   │   │       │   ├── multirepo
+│   │   │       │   │   └── packages
+│   │   │       │   │       ├── package-a
+│   │   │       │   │       └── package-b
+│   │   │       │   ├── nested_symlinks
+│   │   │       │   │   └── mylib
+│   │   │       │   ├── other_path
+│   │   │       │   │   └── lib
+│   │   │       │   ├── quux
+│   │   │       │   │   └── foo
+│   │   │       │   ├── same_names
+│   │   │       │   │   └── foo
+│   │   │       │   ├── symlinked
+│   │   │       │   │   ├── _
+│   │   │       │   │   │   ├── node_modules
+│   │   │       │   │   │   └── symlink_target
+│   │   │       │   │   └── package
+│   │   │       │   └── without_basedir
+│   │   │       └── shadowed_core
+│   │   │           └── node_modules
+│   │   │               └── util
+│   │   ├── reusify
+│   │   │   └── benchmarks
+│   │   ├── run-parallel
+│   │   ├── scheduler
+│   │   │   ├── cjs
+│   │   │   └── umd
+│   │   ├── semver
+│   │   │   ├── bin
+│   │   │   ├── classes
+│   │   │   ├── functions
+│   │   │   ├── internal
+│   │   │   └── ranges
+│   │   ├── sharp
+│   │   │   ├── dist
+│   │   │   ├── install
+│   │   │   ├── lib
+│   │   │   └── src
+│   │   ├── source-map-js
+│   │   │   └── lib
+│   │   ├── styled-jsx
+│   │   │   ├── dist
+│   │   │   │   ├── babel
+│   │   │   │   ├── index
+│   │   │   │   └── webpack
+│   │   │   └── lib
+│   │   ├── sucrase
+│   │   │   ├── bin
+│   │   │   ├── dist
+│   │   │   │   ├── esm
+│   │   │   │   │   ├── parser
+│   │   │   │   │   │   ├── plugins
+│   │   │   │   │   │   │   └── jsx
+│   │   │   │   │   │   ├── tokenizer
+│   │   │   │   │   │   ├── traverser
+│   │   │   │   │   │   └── util
+│   │   │   │   │   ├── transformers
+│   │   │   │   │   └── util
+│   │   │   │   ├── parser
+│   │   │   │   │   ├── plugins
+│   │   │   │   │   │   └── jsx
+│   │   │   │   │   ├── tokenizer
+│   │   │   │   │   ├── traverser
+│   │   │   │   │   └── util
+│   │   │   │   ├── transformers
+│   │   │   │   ├── types
+│   │   │   │   │   ├── parser
+│   │   │   │   │   │   ├── plugins
+│   │   │   │   │   │   │   └── jsx
+│   │   │   │   │   │   ├── tokenizer
+│   │   │   │   │   │   ├── traverser
+│   │   │   │   │   │   └── util
+│   │   │   │   │   ├── transformers
+│   │   │   │   │   └── util
+│   │   │   │   └── util
+│   │   │   ├── register
+│   │   │   └── ts-node-plugin
+│   │   ├── supports-preserve-symlinks-flag
+│   │   │   └── test
+│   │   ├── @swc
+│   │   │   └── helpers
+│   │   │       ├── _
+│   │   │       │   ├── _apply_decorated_descriptor
+│   │   │       │   ├── _apply_decs_2203_r
+│   │   │       │   ├── _apply_decs_2311
+│   │   │       │   ├── _array_like_to_array
+│   │   │       │   ├── _array_with_holes
+│   │   │       │   ├── _array_without_holes
+│   │   │       │   ├── _assert_this_initialized
+│   │   │       │   ├── _async_generator
+│   │   │       │   ├── _async_generator_delegate
+│   │   │       │   ├── _async_iterator
+│   │   │       │   ├── _async_to_generator
+│   │   │       │   ├── _await_async_generator
+│   │   │       │   ├── _await_value
+│   │   │       │   ├── _call_super
+│   │   │       │   ├── _check_private_redeclaration
+│   │   │       │   ├── _class_apply_descriptor_destructure
+│   │   │       │   ├── _class_apply_descriptor_get
+│   │   │       │   ├── _class_apply_descriptor_set
+│   │   │       │   ├── _class_apply_descriptor_update
+│   │   │       │   ├── _class_call_check
+│   │   │       │   ├── _class_check_private_static_access
+│   │   │       │   ├── _class_check_private_static_field_descriptor
+│   │   │       │   ├── _class_extract_field_descriptor
+│   │   │       │   ├── _class_name_tdz_error
+│   │   │       │   ├── _class_private_field_destructure
+│   │   │       │   ├── _class_private_field_get
+│   │   │       │   ├── _class_private_field_init
+│   │   │       │   ├── _class_private_field_loose_base
+│   │   │       │   ├── _class_private_field_loose_key
+│   │   │       │   ├── _class_private_field_set
+│   │   │       │   ├── _class_private_field_update
+│   │   │       │   ├── _class_private_method_get
+│   │   │       │   ├── _class_private_method_init
+│   │   │       │   ├── _class_private_method_set
+│   │   │       │   ├── _class_static_private_field_destructure
+│   │   │       │   ├── _class_static_private_field_spec_get
+│   │   │       │   ├── _class_static_private_field_spec_set
+│   │   │       │   ├── _class_static_private_field_update
+│   │   │       │   ├── _class_static_private_method_get
+│   │   │       │   ├── _construct
+│   │   │       │   ├── _create_class
+│   │   │       │   ├── _create_for_of_iterator_helper_loose
+│   │   │       │   ├── _create_super
+│   │   │       │   ├── _decorate
+│   │   │       │   ├── _defaults
+│   │   │       │   ├── _define_enumerable_properties
+│   │   │       │   ├── _define_property
+│   │   │       │   ├── _dispose
+│   │   │       │   ├── _export_star
+│   │   │       │   ├── _extends
+│   │   │       │   ├── _get
+│   │   │       │   ├── _get_prototype_of
+│   │   │       │   ├── _identity
+│   │   │       │   ├── index
+│   │   │       │   ├── _inherits
+│   │   │       │   ├── _inherits_loose
+│   │   │       │   ├── _initializer_define_property
+│   │   │       │   ├── _initializer_warning_helper
+│   │   │       │   ├── _instanceof
+│   │   │       │   ├── _interop_require_default
+│   │   │       │   ├── _interop_require_wildcard
+│   │   │       │   ├── _is_native_function
+│   │   │       │   ├── _is_native_reflect_construct
+│   │   │       │   ├── _iterable_to_array
+│   │   │       │   ├── _iterable_to_array_limit
+│   │   │       │   ├── _iterable_to_array_limit_loose
+│   │   │       │   ├── _jsx
+│   │   │       │   ├── _new_arrow_check
+│   │   │       │   ├── _non_iterable_rest
+│   │   │       │   ├── _non_iterable_spread
+│   │   │       │   ├── _object_destructuring_empty
+│   │   │       │   ├── _object_spread
+│   │   │       │   ├── _object_spread_props
+│   │   │       │   ├── _object_without_properties
+│   │   │       │   ├── _object_without_properties_loose
+│   │   │       │   ├── _overload_yield
+│   │   │       │   ├── _possible_constructor_return
+│   │   │       │   ├── _read_only_error
+│   │   │       │   ├── _set
+│   │   │       │   ├── _set_prototype_of
+│   │   │       │   ├── _skip_first_generator_next
+│   │   │       │   ├── _sliced_to_array
+│   │   │       │   ├── _sliced_to_array_loose
+│   │   │       │   ├── _super_prop_base
+│   │   │       │   ├── _tagged_template_literal
+│   │   │       │   ├── _tagged_template_literal_loose
+│   │   │       │   ├── _throw
+│   │   │       │   ├── _to_array
+│   │   │       │   ├── _to_consumable_array
+│   │   │       │   ├── _to_primitive
+│   │   │       │   ├── _to_property_key
+│   │   │       │   ├── _ts_add_disposable_resource
+│   │   │       │   ├── _ts_decorate
+│   │   │       │   ├── _ts_dispose_resources
+│   │   │       │   ├── _ts_generator
+│   │   │       │   ├── _ts_metadata
+│   │   │       │   ├── _ts_param
+│   │   │       │   ├── _ts_rewrite_relative_import_extension
+│   │   │       │   ├── _ts_values
+│   │   │       │   ├── _type_of
+│   │   │       │   ├── _unsupported_iterable_to_array
+│   │   │       │   ├── _update
+│   │   │       │   ├── _using
+│   │   │       │   ├── _using_ctx
+│   │   │       │   ├── _wrap_async_generator
+│   │   │       │   ├── _wrap_native_super
+│   │   │       │   ├── _wrap_reg_exp
+│   │   │       │   └── _write_only_error
+│   │   │       ├── cjs
+│   │   │       ├── esm
+│   │   │       ├── scripts
+│   │   │       └── src
+│   │   ├── tailwindcss
+│   │   │   ├── lib
+│   │   │   │   ├── cli
+│   │   │   │   │   ├── build
+│   │   │   │   │   ├── help
+│   │   │   │   │   └── init
+│   │   │   │   ├── css
+│   │   │   │   ├── lib
+│   │   │   │   ├── postcss-plugins
+│   │   │   │   │   └── nesting
+│   │   │   │   ├── public
+│   │   │   │   ├── util
+│   │   │   │   └── value-parser
+│   │   │   ├── nesting
+│   │   │   ├── peers
+│   │   │   ├── scripts
+│   │   │   ├── src
+│   │   │   │   ├── cli
+│   │   │   │   │   ├── build
+│   │   │   │   │   ├── help
+│   │   │   │   │   └── init
+│   │   │   │   ├── css
+│   │   │   │   ├── lib
+│   │   │   │   ├── postcss-plugins
+│   │   │   │   │   └── nesting
+│   │   │   │   ├── public
+│   │   │   │   ├── util
+│   │   │   │   └── value-parser
+│   │   │   ├── stubs
+│   │   │   └── types
+│   │   │       └── generated
+│   │   ├── thenify
+│   │   ├── thenify-all
+│   │   ├── tinyglobby
+│   │   │   ├── dist
+│   │   │   └── node_modules
+│   │   │       ├── fdir
+│   │   │       │   └── dist
+│   │   │       └── picomatch
+│   │   │           └── lib
+│   │   ├── to-regex-range
+│   │   ├── ts-interface-checker
+│   │   │   └── dist
+│   │   ├── tslib
+│   │   │   └── modules
+│   │   ├── @types
+│   │   │   ├── node
+│   │   │   │   ├── assert
+│   │   │   │   ├── compatibility
+│   │   │   │   ├── dns
+│   │   │   │   ├── fs
+│   │   │   │   ├── readline
+│   │   │   │   ├── stream
+│   │   │   │   ├── timers
+│   │   │   │   ├── ts5.6
+│   │   │   │   └── web-globals
+│   │   │   ├── prop-types
+│   │   │   ├── react
+│   │   │   │   └── ts5.0
+│   │   │   └── react-dom
+│   │   │       └── test-utils
+│   │   ├── typescript
+│   │   │   ├── bin
+│   │   │   └── lib
+│   │   │       ├── cs
+│   │   │       ├── de
+│   │   │       ├── es
+│   │   │       ├── fr
+│   │   │       ├── it
+│   │   │       ├── ja
+│   │   │       ├── ko
+│   │   │       ├── pl
+│   │   │       ├── pt-br
+│   │   │       ├── ru
+│   │   │       ├── tr
+│   │   │       ├── zh-cn
+│   │   │       └── zh-tw
+│   │   ├── undici-types
+│   │   ├── update-browserslist-db
+│   │   └── util-deprecate
+│   ├── public
+│   └── src
+│       ├── app
+│       │   ├── connexion
+│       │   ├── espace
+│       │   │   ├── acheteur
+│       │   │   ├── chat
+│       │   │   ├── compte
+│       │   │   ├── diagnostic
+│       │   │   ├── marche
+│       │   │   ├── meteo
+│       │   │   ├── offres
+│       │   │   ├── parcelles
+│       │   │   └── technicien
+│       │   └── inscription
+│       ├── components
+│       └── lib
+├── pod_borer
+├── services-redis-mongo-pocketbase
+└── test_pipeline
+    └── tests
+        ├── cabosse_pourriture_brune
+        ├── cabosse_saine
+        ├── feuille_anthracnose
+        ├── feuille_saine
+        └── feuille_swollen_shoot
+
