@@ -1,1 +1,5 @@
 data.mendeley.com/datasets/bwh3zbpkpv/1
+
+
+pip uninstall -y torch torchvision onnx onnxruntime scikit-learn matplotlib numpy scipy sympy networkx jinja2 mpmath fsspec filelock
+pip cache purge
