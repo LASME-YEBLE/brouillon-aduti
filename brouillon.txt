@@ -1,74 +1,20 @@
-data.mendeley.com/datasets/bwh3zbpkpv/1
+Applique ton plan, avec ces réponses à tes quatre points et deux précisions.
 
+PÉRIMÈTRE
+- CHATBOT : strictement limité aux fiches validées.
+- DOCTEURS : agent distinct. Ils gardent leur LLM libre pour saluer, parler de météo, de parcelles, du ton, et ils utilisent notre modèle photo. NE remplace PAS leurs salutations ni leur météo par des textes fixes. Seule contrainte : tout conseil agronomique (traitement, dose, maladie, pratique) doit venir d'une fiche validée citée par son id, jamais de la connaissance propre du LLM.
 
-pip uninstall -y torch torchvision onnx onnxruntime scikit-learn matplotlib numpy scipy sympy networkx jinja2 mpmath fsspec filelock
-pip cache purge
+TES QUATRE POINTS
+1. Refus : affiche « Je n'ai pas de fiche validée sur ce sujet, consultez un conseiller agricole » et garde la transmission automatique au conseiller en arrière-plan. Le LLM n'est jamais appelé avant ce refus.
+2. Salutations : textes fixes pour le chatbot seulement (voir périmètre pour les Docteurs).
+3. Embeddings : e5-small au format ONNX, version quantifiée int8, avec onnxruntime, sans torch, hors ligne. Gemini reste seulement en secours, hors du chemin principal. Préfixes "query: " et "passage: ". Cache des vecteurs, recalculé seulement si une fiche change.
+4. Seuil : fixe-le d'après le tableau des 28 questions de test, pas à l'avance.
 
+ORDRE DE TRAVAIL
+A. Sécurité d'abord : (1) vérifier le statut « validée » dans fiche_precedente ; (2) température à 0 pour les réponses du chatbot ; (3) refuser toute réponse sans ligne SOURCES au lieu de lui attribuer la fiche principale ; (4) Docteurs : conseil agronomique uniquement via fiche citée.
+B. synonymes.json modifiable (anacarde, anacardier, cajou ; cacao, cacaoyer, cabosse ; manioc, manihot ; swollen shoot, CSSVD, gonflement des rameaux), chargé par recherche.py à la place des synonymes en dur.
+C. Embeddings locaux + recherche hybride. Le sens seul ne peut jamais déclencher une réponse : il faut au moins une preuve par les mots. Poids à régler sur les tests.
+D. Tests pytest : 20 questions reformulées (anacarde/anacardier/cajou, fautes, phrases longues) dont la bonne fiche sort dans le top-3, et 8 questions hors base ou sur fiche non validée qui doivent donner le refus. Tableau réussite/échec, puis réglage du seuil. Garde aussi scripts/evaluer_recherche.py (36/36).
 
-https://drive.google.com/file/d/14rUYOthWaevWzoJwRlt340pik0DtMlH8/view?usp=sharing
-
-https://drive.google.com/file/d/1w11LGNlI8OkVG-itm0D7PluVbtV8XGZB/view?usp=sharing
-
-
-.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur/vision$ python3 organiser.py --dry-run
-bash: /home/termux/Bureau/Projet_academique/app/allo-planteur/vision/.venv/bin/python3: No such file or directory
-(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur/vision$ cd ..
-(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ cd ..
-(.venv) termux@localhost:~/Bureau/Projet_academique/app$ cd ..
-(.venv) termux@localhost:~/Bureau/Projet_academique$ cd ..
-(.venv) termux@localhost:~/Bureau$ python3 organiser.py --dry-run
-bash: /home/termux/Bureau/Projet_academique/app/allo-planteur/vision/.venv/bin/python3: No such file or directory
-(.venv) termux@localhost:~/Bureau$ cd /home/termux/Bureau/Projet_academique/app/allo-planteur
-(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ python3 organiser.py --dry-run
-bash: /home/termux/Bureau/Projet_academique/app/allo-planteur/vision/.venv/bin/python3: No such file or directory
-(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ ^C
-(.venv) termux@localhost:~/Bureau/Projet_academique/app/allo-planteur$ 
-
-
-zip -r allo-planteur.zip vision/scripts vision/dataset/processed vision/dataset/filtre vision/dataset/labels.json vision/dataset/labels_filtre.json
-
-
-
-https://drive.google.com/file/d/1K2W_nogTXg87c8XLrYZ_FHv2r70eDUtJ/view?usp=sharing
-
-
-
-Seuil du filtre (seuil_filtre, 0,70 par défaut) : décide si la photo est acceptée. S'il refuse trop de bonnes photos, descendez à 0,55 ou 0,60, pas moins.
-Seuil du diagnostic (seuil, 0,60 par défaut) : en dessous, le résultat est « incertain » et la fiche n'est pas donnée. Descendez à 0,50 au minimum.
-
-
-Point par point
-1. Normalisation
-
-Déjà fait : minuscules, accents et ponctuation retirés, racine simple. « anacarde », « anacardier » et « anacardiers » donnent tous la même racine. J'ai testé votre exemple : ANA-001 sort pour « anacarde » comme pour « anacardier » (score 0,61 et 0,62).
-Manque : les synonymes sont écrits en dur dans libs/retrieval/recherche.py, pas dans un synonymes.json modifiable.
-Manque : il n'y a pas de synonymes de maladies. « le CSSVD sur mon cacaoyer » ne trouve rien, alors que « gonflement des rameaux » trouve bien CAC-002.
-Manque : « manihot » n'est pas reconnu.
-2. Embeddings
-
-Écart : ils passent aujourd'hui par l'API Gemini, en ligne. Un vecteur par fiche entière est stocké en base, et recalculé seulement quand la fiche est validée. Sans internet, seule la recherche par mots fonctionne.
-Ce qui manque : le modèle local, le découpage en paragraphes et le fichier cache.
-Bon à savoir : sentence-transformers et torch ne sont pas installés. Les ajouter représente plusieurs centaines de Mo, plus un téléchargement unique du modèle (environ 470 Mo) ; ensuite, tout tourne hors ligne. Il reste 23 Go libres, c'est faisable.
-3. Recherche hybride
-
-Écart : le score des mots n'est pas un vrai BM25, c'est une couverture pondérée par la rareté des mots. Le mélange est 0,6 mots / 0,4 sens, l'inverse de votre demande. Le sens seul ne peut jamais faire répondre : il faut au moins une preuve par les mots.
-Déjà fait : la recherche renvoie déjà jusqu'à 3 fiches, avec leurs scores.
-4. Garde-fous : deux vraies fuites
-
-Déjà bien : seules les fiches validées sont cherchées, et un seuil de 0,35 bloque les réponses faibles.
-Fuite 1, fiche non validée : la fonction qui reprend la fiche de la réponse précédente (fiche_precedente) ne vérifie pas son statut. Dans un Docteur, une fiche passée ensuite en brouillon ou archivée peut donc encore servir.
-Fuite 2, connaissances propres : deux chemins laissent le LLM écrire sans fiche. Le premier est la conversation « sans fiche » du chatbot (salutations, classement du message). Le second est le guide LLM des Docteurs, qui reçoit aussi les parcelles et la météo, et dont j'ai assoupli le contrôle de vocabulaire pour le ton.
-Écart, refus : sans fiche, le message actuel est différent du vôtre. La question est transmise au conseiller, et le LLM est parfois appelé avant ce refus.
-Écart, température et source : la température est de 0,2, pas de 0. Une réponse sans ligne SOURCES reçoit par défaut la fiche principale au lieu d'être refusée.
-5. Tests
-
-Déjà fait : un script d'évaluation existe (scripts/evaluer_recherche.py avec data/eval/questions.yaml) et donnait 36/36 avec les mots et le sens.
-Manque : les 20 + 8 cas que vous décrivez, en pytest, avec le tableau réussite/échec.
-Quatre points de votre prompt à trancher
-Le refus. Votre texte exact (« consultez un conseiller agricole ») remplacerait la transmission automatique au conseiller, qui alimente son menu Questions. Je propose de garder votre phrase à l'écran et la transmission en arrière-plan.
-Les Docteurs et les salutations. Votre règle absolue interdit au LLM de parler sans fiche. Cela supprime aussi les salutations chaleureuses et la météo rédigée des Docteurs. Je propose que ces deux réponses passent par des textes fixes, sans LLM. L'agent garderait ses outils (météo, parcelles, diagnostics), mais toute phrase de conseil viendrait d'une fiche citée.
-Le poids de sentence-transformers. Il installe torch sur le serveur. L'alternative légère est le même modèle e5-small au format ONNX, avec onnxruntime, déjà utilisé par les Docteurs. Elle reste hors ligne, sans torch, sous licence MIT.
-Le seuil de 0,5. Il dépendra du nouveau score. Je le fixerai d'après le tableau des 28 questions, pas à l'avance.
-Dites-moi ce que vous retenez sur ces quatre points, ou « applique tel quel », et je déroule les étapes 1 à 6 dans l'ordre.
-5. Tests (pytest) : 20 questions reformulées (anacarde/anacardier/cajou, fautes, phrases longues) dont la bonne fiche doit sortir dans le top-3 ; 8 questions hors base ou sur fiche non validée qui doivent donner le refus. Affiche un tableau réussite/échec et ajuste le seuil.
-6. Garde le code simple et lisible, tourne hors ligne, ne dépasse pas 120 Mo de modèle. Ne copie aucun code externe sous licence incompatible. Dis-moi les fichiers modifiés et comment lancer les tests.
+CONTRAINTES
+Code simple et lisible, aucune dépendance lourde, modèle sous ~120 Mo si possible, licences compatibles. Ne casse pas l'existant. À la fin : liste des fichiers modifiés, commande pour lancer les tests, et résultats chiffrés avant/après.
