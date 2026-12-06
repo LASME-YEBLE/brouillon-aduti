@@ -34,3 +34,7 @@ La traduction automatique produit seulement un BROUILLON. Aucun producteur ne vo
 
 CONTRAINTES
 Code simple, hors ligne, sans casser l'existant. Fin : liste des fichiers modifiés, commandes de test, temps de traduction, taille du modèle.
+
+
+
+https://drive.google.com/file/d/1o-0pxPu5KEQC-zmTVTGlgOmaqGN6STCK/view?usp=sharing
